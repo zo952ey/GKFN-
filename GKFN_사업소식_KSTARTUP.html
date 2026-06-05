@@ -1,0 +1,2798 @@
+﻿
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-71469923-1"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() {
+	dataLayer.push(arguments);
+}
+gtag('js', new Date());
+gtag('config', 'UA-71469923-1');
+</script>
+	
+		
+		
+		
+	
+	<title>사업 소식</title>
+	<meta name="Keywords" content="K-Startup 창업지원포털>알림마당>창업정보>사업 소식">
+	<meta name="Description" content="K-Startup 창업지원포털>알림마당>창업정보>사업 소식">
+	<!-- <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/> -->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+	
+	
+			<!-- <script>console.log("target meta")</script> -->
+			<meta name="robots" content="noindex,follow" />
+	
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+
+	<meta name="format-detection" content="telephone=no,address=no,email=no" />
+
+
+	<meta property="og:title" content="&gt;K-Startup 창업지원포털&gt;알림마당&gt;창업정보&gt;사업 소식"/>
+	<meta property="og:description" content="&gt;K-Startup 창업지원포털&gt;알림마당&gt;창업정보&gt;사업 소식"/>
+	
+		
+			<meta property="og:image" content="https://www.k-startup.go.kr/images/main_kstartup.jpg"/>
+		
+		
+		
+	
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="k-startup"/>
+	<meta property="og:locale:alternate" content="ko_KR" />
+
+	
+		<link rel="shortcut icon" type="image/x-icon" href="/cubersc/cube.ico" />
+	
+
+<!--header-->
+	
+
+
+
+
+
+
+
+
+	<script>
+		var isOldIe = false;
+	</script>
+	<!--[if lt IE 10]>
+		<script>
+			isOldIe = true;
+		</script>
+	<![endif]-->
+
+
+
+	<base href="https://www.k-startup.go.kr/"/>
+<meta charset="utf-8"/>
+<link href="/cubersc/templete/common/css/subcommon.css"  rel="stylesheet" type="text/css" />
+
+	
+	
+	<link href="/cubersc/templete/common/css/jquery-ui.css"  rel="stylesheet" type="text/css" />
+	<link href="/cubersc/templete/common/css/owl.carousel.css"  rel="stylesheet" type="text/css" />
+	
+	
+	<link href="/cubersc/templete/common/css/base.css"  rel="stylesheet" type="text/css" />
+    
+    
+    <link href="/cubersc/common/css/loading-spiner.css" rel="stylesheet" type="text/css" />
+    <link href="/cubersc/mngr/font/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet">
+	
+	
+		<link href="/cubersc/common/css/sns1.css"  rel="stylesheet" type="text/css" />
+	
+	
+	<script src="/cubersc/templete/common/js/jquery-1.12.0.min.js"></script>
+	<script src="/cubersc/templete/common/js/jquery-ui.min.js"></script>
+	<script src="/cubersc/templete/common/js/owl.carousel.min.js"></script>
+	<script src="/cubersc/templete/common/js/common.js"></script>
+	<script src="/cubersc/common/itg-js.js"></script>
+	<script src="/cubersc/common/plugins/validation/validator.js"></script>
+	<script src="/cubersc/common/plugins/validation/accessability.js"></script>
+	<!-- <script src="/cheditor/cheditor.js"></script> -->
+	<script src="/cubersc/common/itg-popwin.js"></script>
+	
+<!--//header-->
+
+	
+
+<!-- <meta charset="UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" /> -->
+<!-- <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0" />
+<meta name="apple-mobile-web-app-capable" content="yes" /> -->
+
+<!-- jquery -->
+<script src="/cubersc/templete/kstartup1/lib/js/jquery-1.12.4.min.js"></script>
+<script src="/cubersc/templete/kstartup1/lib/js/jquery-latest.js"></script>
+<!-- //플러그인 -->
+<script src="/cubersc/templete/kstartup1/lib/js/slick.js"></script>
+<script src="/cubersc/templete/kstartup1/lib/js/jquery.hmbrgr.js"></script>
+<!-- script -->
+<script src="/cubersc/templete/kstartup1/js/common.js"></script>
+<script src="/cubersc/templete/kstartup1/js/sub.js"></script>
+
+<script>
+	var anyidAdaptor = anyidAdaptor || {};
+	
+	
+	
+	
+	
+	
+	
+	/*이용기관 수정 영역 Start*/
+	anyidAdaptor.orgLogin = function(data){
+	    //정부 통합인증SDK_연계가이드 4.4.1.3 이용기관 로그인(토글 off) 참조
+	    //제공되는 라이브러리 메소드로 인증데이터 decrypt 이후 자체 로그인 로직 개발
+		const params = new URLSearchParams(location.search);
+		var obj ={
+			ssob : data.ssob
+			, tag : params.get("tx")
+			, endPoint : params.get("endPoint")
+		}
+		
+	    $.ajax({
+	        url: "/web/module/webLGIN_anyidOrgLoginProc.ajax",
+	        type: "post",
+	        contentType: "application/json",
+	        data: JSON.stringify(obj),
+	        async: false,
+	        cache: false,
+	        success: function (data) {
+	        	if(data == null || data.result == null || data.result == "") {
+	        		alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (error990)");
+	        		return;
+	        	}
+	        	
+	        	
+	        	if (data.result == 0) {
+	        		if (data.endPoint != null && data.endPoint != "") {
+	        			window.location.href = data.endPoint;
+	        		} else {
+	        			window.location.href = "/web/main/index.do";
+	        		}
+	        	} else if (data.result == 91) {
+	        		alert("K-스타트업에 등록되어있지 않습니다. 회원가입으로 안내합니다.");
+	        		window.location.href = "/web/contents/webMEMB_JOIN.do";
+	        	} else if(data.result == 2) {
+	        		if(data.url != null && data.url.indexOf("MEMB_JOIN") > -1){
+            			document.location.href = "/web/main/index.do";
+            		} else {
+            			if (data.backUrl != null && data.backUrl != "") {
+            				if (data.url != null && data.url.indexOf("?") > -1) {
+            					document.location.href  = data.url + "&backUrl=" + data.backUrl;	
+            				} else {
+            					document.location.href  = data.url + "?backUrl=" + data.backUrl;
+            				}
+            			} else {
+            				if (data.url != null && data.url != "") {
+            					document.location.href = data.url;	
+            				} else {
+            					document.location.href = "/web/main/index.do";
+            				}
+            					
+            			}
+            		}
+	            } else if(data.result == "3"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "4"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "5"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "6"){
+	            	var form = document.createElement("form");
+	            	
+	            	var inputFlag = document.createElement("input");
+	            	inputFlag.setAttribute("type", "hidden");
+	            	inputFlag.setAttribute("name", "flag");
+	            	inputFlag.setAttribute("value", "login");
+	            	
+	            	var inputUserCi = document.createElement("input");
+	            	inputUserCi.setAttribute("type", "hidden");
+	            	inputUserCi.setAttribute("name", "userCi");
+	            	inputUserCi.setAttribute("value", data.userCi);
+	            	
+	            	var inputReturnUrl = document.createElement("input");
+	            	inputReturnUrl.setAttribute("type", "hidden");
+	            	inputReturnUrl.setAttribute("name", "returnUrl");
+	            	inputReturnUrl.setAttribute("value", data.url);
+	            		            	
+	            	form.appendChild(inputFlag);
+	            	form.appendChild(inputUserCi);
+	            	form.appendChild(inputReturnUrl);
+	            	
+	            	form.setAttribute("method", "post");
+	        		form.setAttribute("action", "/passni/kstartup/tokenInfoRelay.jsp");
+	        		
+	        		document.body.appendChild(form);
+	        		
+	        		form.submit();
+	            } else if(data.result == "7"){
+	            	var form = document.createElement("form");
+	            	
+	            	var inputFlag = document.createElement("input");
+	            	inputFlag.setAttribute("type", "hidden");
+	            	inputFlag.setAttribute("name", "flag");
+	            	inputFlag.setAttribute("value", data.flag);
+	            	
+	            	var inputReturnUrl = document.createElement("input");
+	            	inputReturnUrl.setAttribute("type", "hidden");
+	            	inputReturnUrl.setAttribute("name", "returnUrl");
+	            	inputReturnUrl.setAttribute("value", data.returnUrl);
+	            	
+	            	form.appendChild(inputFlag);
+	            	form.appendChild(inputReturnUrl);
+	            		            	
+	            	form.setAttribute("method", data.method);
+	        		form.setAttribute("action", data.action);
+	        		
+	        		document.body.appendChild(form);
+	        		
+	        		form.submit();
+	            } else if(data.result == "10") {
+	            	document.location.href = "/web/main/index.do";
+	            } else if (data.result < 0) {
+		        	alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (errorCode:" + data.result + ")");
+		        	return;
+		        } else {
+		        	document.location.href = "/web/main/index.do";
+		        }
+
+	        }, error: function (request, status, error) {
+	    		alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (error995)");
+	    		return;
+	        }
+	    });
+	}
+	/*이용기관 수정 영역 End*/
+	
+	
+	/*이용기관 문구수정 영역 Start*/
+	anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+	    if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+			anyidAdaptor.orgLogin();
+			return;
+	    }else{
+			anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+	    }
+	}
+	/*이용기관 문구수정 영역 End*/
+	
+	
+	
+	
+	anyidAdaptor.portalJoinUri = "null";
+	anyidAdaptor.certData = null;
+	anyidAdaptor.ssoByPass = "0";
+	anyidAdaptor.niRegYn = "null";
+	anyidAdaptor.agencyContextPath = "";
+	
+	
+	anyidAdaptor.success = function(data){
+	    if(anyidAdaptor.ssoByPass != 0 || !data.useSso) {
+			anyidAdaptor.orgLogin(data);
+	    } else {
+			anyidAdaptor.certData = data;
+			anyidAdaptor.userCheck();
+	    }  
+	}
+	
+	anyidAdaptor.userCheck = function(){
+	    var xhr = new XMLHttpRequest();
+	    xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+	    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+	
+	    xhr.onreadystatechange = function() {
+			if (xhr.readyState === 4 && xhr.status === 200) {
+			    var response = JSON.parse(xhr.responseText);
+			    if (response.success) {
+					anyidAdaptor.ssoLogin();
+			    } else {
+					setTimeout(function() {
+				    	anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+					}, 100);  
+			    }
+			}
+	    };
+	
+	    let jsonObject = new Object();
+	    jsonObject.txId = anyidAdaptor.certData.txId;
+	    jsonObject.ssob = anyidAdaptor.certData.ssob;
+	    jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+	    
+	    let jsonStr = JSON.stringify(jsonObject);
+	    let encodedString = btoa(jsonStr);
+	    
+	    var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+	    xhr.send(data);
+	    
+	}
+	
+	//anyid가입
+	anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+	
+	    var url = portalJoinUri+encodeURIComponent(memberData);
+	    anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+	
+	    window.addEventListener("message", function(event) {
+			var result;
+			try {
+			    result = JSON.parse(event.data);
+			} catch (error) {
+			    console.error("Received message is not valid JSON:", error);
+			    return;
+			}
+		
+			if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+			    return;
+			}
+			if(result.status === "success") {
+			    if(result.trmsAgreYn == "Y"){
+					anyidAdaptor.ssoLogin();
+			    }else{
+					anyidAdaptor.orgLogin();
+			    }
+			}else{
+			    
+			    anyidAdaptor.orgLogin();
+			}
+	
+	    }, false);
+	}
+	
+	// 팝업 호출
+	anyidAdaptor.popup = function(url, name, width, height){
+	    let left = (screen.width) ? (screen.width-width)/2 : 0;
+	    let top = (screen.height) ? (screen.height-height)/2 : 0;
+	    let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+	    if(popup){
+			popup.focus();
+	    }
+	}
+	
+	anyidAdaptor.ssoLogin = function(){
+	    let jsonObject = new Object();
+	    jsonObject.txId = anyidAdaptor.certData.txId;
+	    jsonObject.ssob = anyidAdaptor.certData.ssob;
+	    jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+	    let jsonStr = JSON.stringify(jsonObject);
+	    let encodedString = btoa(jsonStr);
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+	    var urlWithParams = baseUrl + "?data=" + encodedString;
+	    window.location.href = urlWithParams;
+	    
+	}
+	
+	anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+	    var subUrl = "";
+	    
+	    if (endPoint && endPoint.trim() !== "") {
+			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
+	    
+	    if (!acrValues && acrValues.trim() == "") {
+			acrValues = "3" 
+	    }
+	    
+	    if (acrValues && acrValues.trim() !== "") {
+			if(subUrl == ""){
+			    subUrl = "?";
+			}else{
+			    subUrl = subUrl + "&";
+			}
+			subUrl = subUrl + "acrValues=" + acrValues;
+	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
+	    
+	    window.location.replace(baseUrl+subUrl);
+	}
+	
+	/**/
+	anyidAdaptor.ssoLogout = function(endPoint) {
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+	    baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+	    window.location.replace(baseUrl);
+	}
+	/**/
+	anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+	
+	}
+	/**/
+	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
+	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+	}
+	
+	/**/
+	anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+	    var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);;
+	    window.open(baseUrl, "_blank");
+	}
+</script>
+<!-- //script -->
+<!-- css -->
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/css/common.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/css/layout.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/css/sub.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/css/nnoFndEcs.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/lib/css/slick.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/css/tracer.css"/>
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/font/dingbat_xeicon.css">
+<link rel="stylesheet" type="text/css" href="/cubersc/templete/kstartup1/font/fontawesome-7.1.0.css">
+<!-- //css -->
+<style>
+	#a_btnTop:focus-visible { outline: red auto 3px; outline-offset: 2px; }
+	#a_btnHelp:focus-visible { outline: red auto 3px; outline-offset: 2px; }
+</style>
+
+<script>
+var loginID = "";
+
+function openChatbot() {
+	
+	
+    const params = new URLSearchParams(); // null 은 "" 으로 맵핑
+    params.append("aprcClss","K"); // 진입구분필드 PMS admin : A, Front : F, K-Startup : K
+    params.append("lginID",loginID); // 로그인 한 경우 로그인 ID, 로그인 X ""(null)
+    params.append("blngClss",""); // 소속구분필드 k-startup에서는 사용X 전담기관 : 1, 주관기관 : 2, (예비)창업자 : 3, 소속 구분 X : ""(null)
+    params.append("qustnCtgr",""); // 질문카테고리필드 사업공고 : P, FAQ : F, 이용가이드 : G, 등록매뉴얼 : M, 질문카테고리 X : ""(null)
+    params.append("preQustn",""); // 선행질문, 선행질문 X : ""(null)
+    
+    fetch('https://pms.k-startup.go.kr/chatbot/api/post/lnkAIChatBotPopup', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'
+        },
+        body: params
+    }).then(response => {
+        if (!response.ok) {
+            throw new Error('HTTP error! status: ');
+        }
+        return response.json();
+    }).then(data => {
+        console.log('Session created: ', data)
+        const chatbotUrl = data.redirectUrl; // api 에서 팝업 주소 리턴 (주소 + jwtToken)
+        console.log('chatbotUrl: ', chatbotUrl)
+      	const chatbotWindow = window.open('https://pms.k-startup.go.kr' + chatbotUrl, '_blank', 'width=1080,height=900'); // api 받은 주소로 팝업 호출
+        //const chatbotWindow = window.open(chatbotUrl); // api 받은 주소로 팝업 호출
+    }).catch(error => {
+        console.log('Error opening chatbot:', error)
+    })
+}
+</script>
+
+
+	<!--[if lte IE 9]><script src="/cubersc/templete_common/js/html5shiv.js"></script><script src="/cubersc/templete_common/js/respond.min.js"></script><![endif]-->
+	
+	<script>
+		let logoutUrl = "";
+	</script>
+	
+		
+			<script>
+				logoutUrl = "javascript:anyidAdaptor.ssoLogout('/web/main/index.do');";
+			</script>
+		
+		
+	
+	
+	<script>
+		
+		
+	</script>
+</head>
+<body class="sub">
+	<div id="accessibility">
+		<a href="#container">본문 바로가기</a>
+		
+	</div>
+
+	<!-- 본문 영역 -->
+	
+	<!-- header  -->
+	<header id="header">
+				<div class="header_wrap main_header_wrap">
+					<!-- <script type="text/javascript" src="/cheditor/cheditor.js"></script> -->
+
+<script>
+	var anyidAdaptor = anyidAdaptor || {};
+	
+	
+	
+	
+	
+	
+	
+	/*이용기관 수정 영역 Start*/
+	anyidAdaptor.orgLogin = function(data){
+	    //정부 통합인증SDK_연계가이드 4.4.1.3 이용기관 로그인(토글 off) 참조
+	    //제공되는 라이브러리 메소드로 인증데이터 decrypt 이후 자체 로그인 로직 개발
+		const params = new URLSearchParams(location.search);
+		var obj ={
+			ssob : data.ssob
+			, tag : params.get("tx")
+			, endPoint : params.get("endPoint")
+		}
+		
+	    $.ajax({
+	        url: "/web/module/webLGIN_anyidOrgLoginProc.ajax",
+	        type: "post",
+	        contentType: "application/json",
+	        data: JSON.stringify(obj),
+	        async: false,
+	        cache: false,
+	        success: function (data) {
+	        	if(data == null || data.result == null || data.result == "") {
+	        		alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (error990)");
+	        		return;
+	        	}
+	        	
+	        	
+	        	if (data.result == 0) {
+	        		if (data.endPoint != null && data.endPoint != "") {
+	        			window.location.href = data.endPoint;
+	        		} else {
+	        			window.location.href = "/web/main/index.do";
+	        		}
+	        	} else if (data.result == 91) {
+	        		alert("K-스타트업에 등록되어있지 않습니다. 회원가입으로 안내합니다.");
+	        		window.location.href = "/web/contents/webMEMB_JOIN.do";
+	        	} else if(data.result == 2) {
+	        		if(data.url != null && data.url.indexOf("MEMB_JOIN") > -1){
+            			document.location.href = "/web/main/index.do";
+            		} else {
+            			if (data.backUrl != null && data.backUrl != "") {
+            				if (data.url != null && data.url.indexOf("?") > -1) {
+            					document.location.href  = data.url + "&backUrl=" + data.backUrl;	
+            				} else {
+            					document.location.href  = data.url + "?backUrl=" + data.backUrl;
+            				}
+            			} else {
+            				if (data.url != null && data.url != "") {
+            					document.location.href = data.url;	
+            				} else {
+            					document.location.href = "/web/main/index.do";
+            				}
+            					
+            			}
+            		}
+	            } else if(data.result == "3"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "4"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "5"){
+	            	document.location.href = "/web/main/index.do";
+	            } else if(data.result == "6"){
+	            	var form = document.createElement("form");
+	            	
+	            	var inputFlag = document.createElement("input");
+	            	inputFlag.setAttribute("type", "hidden");
+	            	inputFlag.setAttribute("name", "flag");
+	            	inputFlag.setAttribute("value", "login");
+	            	
+	            	var inputUserCi = document.createElement("input");
+	            	inputUserCi.setAttribute("type", "hidden");
+	            	inputUserCi.setAttribute("name", "userCi");
+	            	inputUserCi.setAttribute("value", data.userCi);
+	            	
+	            	var inputReturnUrl = document.createElement("input");
+	            	inputReturnUrl.setAttribute("type", "hidden");
+	            	inputReturnUrl.setAttribute("name", "returnUrl");
+	            	inputReturnUrl.setAttribute("value", data.url);
+	            		            	
+	            	form.appendChild(inputFlag);
+	            	form.appendChild(inputUserCi);
+	            	form.appendChild(inputReturnUrl);
+	            	
+	            	form.setAttribute("method", "post");
+	        		form.setAttribute("action", "/passni/kstartup/tokenInfoRelay.jsp");
+	        		
+	        		document.body.appendChild(form);
+	        		
+	        		form.submit();
+	            } else if(data.result == "7"){
+	            	var form = document.createElement("form");
+	            	
+	            	var inputFlag = document.createElement("input");
+	            	inputFlag.setAttribute("type", "hidden");
+	            	inputFlag.setAttribute("name", "flag");
+	            	inputFlag.setAttribute("value", data.flag);
+	            	
+	            	var inputReturnUrl = document.createElement("input");
+	            	inputReturnUrl.setAttribute("type", "hidden");
+	            	inputReturnUrl.setAttribute("name", "returnUrl");
+	            	inputReturnUrl.setAttribute("value", data.returnUrl);
+	            	
+	            	form.appendChild(inputFlag);
+	            	form.appendChild(inputReturnUrl);
+	            		            	
+	            	form.setAttribute("method", data.method);
+	        		form.setAttribute("action", data.action);
+	        		
+	        		document.body.appendChild(form);
+	        		
+	        		form.submit();
+	            } else if(data.result == "10") {
+	            	document.location.href = "/web/main/index.do";
+	            } else if (data.result < 0) {
+		        	alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (errorCode:" + data.result + ")");
+		        	return;
+		        } else {
+		        	document.location.href = "/web/main/index.do";
+		        }
+
+	        }, error: function (request, status, error) {
+	    		alert("시스템에 문제가 발생했습니다. 고객 지원 (1357)에 문의바랍니다. (error995)");
+	    		return;
+	        }
+	    });
+	}
+	/*이용기관 수정 영역 End*/
+	
+	
+	/*이용기관 문구수정 영역 Start*/
+	anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+	    if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+			anyidAdaptor.orgLogin();
+			return;
+	    }else{
+			anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+	    }
+	}
+	/*이용기관 문구수정 영역 End*/
+	
+	
+	
+	
+	anyidAdaptor.portalJoinUri = "null";
+	anyidAdaptor.certData = null;
+	anyidAdaptor.ssoByPass = "0";
+	anyidAdaptor.niRegYn = "null";
+	anyidAdaptor.agencyContextPath = "";
+	
+	
+	anyidAdaptor.success = function(data){
+	    if(anyidAdaptor.ssoByPass != 0 || !data.useSso) {
+			anyidAdaptor.orgLogin(data);
+	    } else {
+			anyidAdaptor.certData = data;
+			anyidAdaptor.userCheck();
+	    }  
+	}
+	
+	anyidAdaptor.userCheck = function(){
+	    var xhr = new XMLHttpRequest();
+	    xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+	    xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+	
+	    xhr.onreadystatechange = function() {
+			if (xhr.readyState === 4 && xhr.status === 200) {
+			    var response = JSON.parse(xhr.responseText);
+			    if (response.success) {
+					anyidAdaptor.ssoLogin();
+			    } else {
+					setTimeout(function() {
+				    	anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+					}, 100);  
+			    }
+			}
+	    };
+	
+	    let jsonObject = new Object();
+	    jsonObject.txId = anyidAdaptor.certData.txId;
+	    jsonObject.ssob = anyidAdaptor.certData.ssob;
+	    jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+	    
+	    let jsonStr = JSON.stringify(jsonObject);
+	    let encodedString = btoa(jsonStr);
+	    
+	    var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+	    xhr.send(data);
+	    
+	}
+	
+	//anyid가입
+	anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+	
+	    var url = portalJoinUri+encodeURIComponent(memberData);
+	    anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+	
+	    window.addEventListener("message", function(event) {
+			var result;
+			try {
+			    result = JSON.parse(event.data);
+			} catch (error) {
+			    console.error("Received message is not valid JSON:", error);
+			    return;
+			}
+		
+			if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+			    return;
+			}
+			if(result.status === "success") {
+			    if(result.trmsAgreYn == "Y"){
+					anyidAdaptor.ssoLogin();
+			    }else{
+					anyidAdaptor.orgLogin();
+			    }
+			}else{
+			    
+			    anyidAdaptor.orgLogin();
+			}
+	
+	    }, false);
+	}
+	
+	// 팝업 호출
+	anyidAdaptor.popup = function(url, name, width, height){
+	    let left = (screen.width) ? (screen.width-width)/2 : 0;
+	    let top = (screen.height) ? (screen.height-height)/2 : 0;
+	    let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+	    if(popup){
+			popup.focus();
+	    }
+	}
+	
+	anyidAdaptor.ssoLogin = function(){
+	    let jsonObject = new Object();
+	    jsonObject.txId = anyidAdaptor.certData.txId;
+	    jsonObject.ssob = anyidAdaptor.certData.ssob;
+	    jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+	    let jsonStr = JSON.stringify(jsonObject);
+	    let encodedString = btoa(jsonStr);
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+	    var urlWithParams = baseUrl + "?data=" + encodedString;
+	    window.location.href = urlWithParams;
+	    
+	}
+	
+	anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+	    var subUrl = "";
+	    
+	    if (endPoint && endPoint.trim() !== "") {
+			subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: subUrl : " + subUrl);
+	    
+	    if (!acrValues && acrValues.trim() == "") {
+			acrValues = "3" 
+	    }
+	    
+	    if (acrValues && acrValues.trim() !== "") {
+			if(subUrl == ""){
+			    subUrl = "?";
+			}else{
+			    subUrl = subUrl + "&";
+			}
+			subUrl = subUrl + "acrValues=" + acrValues;
+	    }
+	    console.log("anyidAdaptor.ssoLoginPageSub :: ssoLoginPageSub : baseUrl+subUrl : " + baseUrl + "/" + subUrl);
+	    
+	    window.location.replace(baseUrl+subUrl);
+	}
+	
+	/**/
+	anyidAdaptor.ssoLogout = function(endPoint) {
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+	    baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+	    window.location.replace(baseUrl);
+	}
+	/**/
+	anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+	
+	}
+	/**/
+	anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+	    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/web/main/index.do";
+	    console.log("anyidAdaptor.ssoLoginPage :: endPoint : " + endPoint);
+	    var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+	    console.log("anyidAdaptor.ssoLoginPage :: baseUrl : " + baseUrl);
+	    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+	}
+	
+	/**/
+	anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+	    var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);;
+	    window.open(baseUrl, "_blank");
+	}
+</script>
+<script type="text/javascript">
+
+	var prevOpenSearchWrapFocusElement;
+ 
+	/******************************************
+	 * Function 명 : notiPop
+	 * Function 기능명 : 메인 알림 팝업 조회
+	 * Return : 
+	 * 작성자 : (주)아이티굿 개발팀 정성탁
+	 * 작성일 : 2022-02-28
+	 * 변경로그 : 2022-02-28
+	 ******************************************/
+	function notiPop(){
+		  $.ajax({
+			      type:'post'
+			    , url: "/web/main/popNotiPop.do"
+			  //, data:""
+				, dataType: "html"
+				, contentType: "text/html; charset=utf-8"
+				, success: function(data) {
+	              $('#notiPop').html(data);
+	              setTabInnerLayerPopup('notiPop');
+				}
+		  });
+	}
+
+	/******************************************
+	 * Function 명 : toSearch
+	 * Function 기능명 : 통합검색 조회
+	 * Return : 
+	 * 작성자 : (주)아이티굿 개발팀 정성탁
+	 * 작성일 : 2022-03-15
+	 * 변경로그 : 2022-03-15
+	 ******************************************/
+	function toSearch(searchStr){
+		if (searchStr != null) {
+			$('#qt').val(searchStr);	
+		}
+		
+		let nowUrl = document.location.href;	 
+	    let url =  nowUrl.split("//")[1].split("/")[0];
+        let schUrl = "";
+        
+        schUrl = document.location.protocol + "//ksearch.k-startup.go.kr/search/front/Search.jsp";
+		
+        if(!$('#qt').val()){
+        	alert("검색 내용을 입력하셔야 합니다.");
+        	return;
+        }
+        
+		$('#searchForm').attr("action",schUrl).submit();
+		
+	}
+	
+	function fn_open_search_wrap() {
+		prevOpenSearchWrapFocusElement = document.activeElement;
+		$("#keywordDiv").html("");
+		
+		$.ajax({
+		      type:'post'
+		    , async: false
+		    , url: "/web/module/getSearchStatus.do"
+			, dataType: "json"
+			, data: {weekDaySe:"week"}
+			, success: function(data) {				
+				if (data.resultCode != "0") {
+					console.log("resultCode : " + data.resultCode);
+					console.log("resultMessage : " + data.resultMessage);
+				} else {
+					console.log("success");
+					
+					var keywordHtml = "";
+					keywordHtml += "<div class='keyword'>";
+					keywordHtml += "	<p class='tit'><span class='f_blue'>#인기검색어</span>를 확인해보세요</p>";
+					keywordHtml += "	<p class='tag' id='keywordList'></p>";	
+					keywordHtml += "</div>";
+					
+					$("#keywordDiv").html(keywordHtml);			
+					
+					var index = 0;
+					data.resultData.forEach(function(searchStr){
+						if (index > 9) {
+							return false;
+						} else if (index > 8) {
+							$("#keywordList").append("<a href='javascript:toSearch(\"" + searchStr + "\")' id=\"lastKeywordA\">" + searchStr + "</a>");
+							index++;
+							return false;
+						}
+						
+						$("#keywordList").append("<a href='javascript:toSearch(\"" + searchStr + "\")'>" + searchStr + "</a>");
+						index++;
+					});
+					
+					$("#lastKeywordA").keydown(function(e) {
+						if (e.keyCode === 9) {
+							if(!e.shiftKey) {
+								//e.preventDefault();
+								$(".search_wrap").fadeOut().removeAttr('tabindex');
+								$(".btn-search").focus();
+							}
+						}
+					});
+				}
+			}
+		});
+
+		$(".search_wrap").fadeIn().attr('tabindex','0').focus();
+		
+		setTabInnerLayerPopup("tot_search_wrap");
+	}
+</script>
+
+<div class="header_inner">
+					<div class="header_top">
+						<div class="content_inner clear">
+							<!-- 20260415 변경 :S -->
+							<ul class="h_top_left">
+								<li><a href="https://www.mss.go.kr/site/smba/main.do" target="_blank" title="새창으로 중소벤처기업부 사이트열기">중소벤처기업부</a></li>
+								<li><a href="https://www.kised.or.kr/index.es?sid=a1" target="_blank" title="새창으로 창업진흥원 사이트열기">창업진흥원</a></li>
+								
+								<!-- <li><a href="/web/contents/webFSBIPBANC.do"><span class="blind">2026 창업지원사업통합공고</span></a></li> -->
+								<!-- <li><a href="/passni/kstartup/tokenInfoRelay.jsp?flag=biz" target="_blank" title="새창으로 사업신청관리 사이트열기"><span class="blind">사업신청관리</span></a></li> -->
+								
+								<li><a href="/passni/kstartup/tokenInfoRelay.jsp?flag=biz" target="_blank" title="새창으로 사업신청관리 사이트열기"><span class="blind">사업신청관리</span></a></li>
+									<li><a href="/web/contents/webFAQ.do"><span class="blind">자주하는 질문</span></a></li>
+							</ul>
+							<!-- 20260415 변경 :E -->
+							
+							<ul class="h_top_right">
+								<li>
+												<a href="javascript:anyidAdaptor.ssoLoginPage('/web/main/index.do','');" title="로그인">로그인</a>
+													</li>
+										<li><a href="/web/contents/webMEMB_JOIN.do" title="회원가입">회원가입</a></li>
+										<li>
+												<a href="/imsso/login.do?anyidLginUseYn=N&snsLoginYn=N&returnUrl=">
+													<img src="/cubersc/templete/kstartup1/img/button_icon_01.png" style="vertical-align:middle;"/>
+													중기원패스 통합로그인
+												</a>
+											</li>
+										<li class="facebook_icon"><a href="https://facebook.com/startup.go.kr" target="_blank" title="페이스북 새창으로 열기"><span class="blind">페이스북 새창으로 열기</span></a></li>
+								<li class="blog_icon"><a href="https://blog.naver.com/k-startup" target="_blank" title="블로그 새창으로 열기"><span class="blind">블로그 새창으로 열기</span></a></li>
+								<!--로그인후-->
+								<li class="mypage m_icon"><button type="button" class="btn-maypage"><span class="blind">마이페이지</span></button>
+									<ul class="my_2dep" style="min-width:200px; transform:translateX(-70%);">
+									<li>
+											<a href="javascript:anyidAdaptor.ssoLoginPage('/web/main/index.do','');" title="로그인">로그인</a>
+												</li>
+										<li>
+												<a href="/imsso/login.do?anyidLginUseYn=N&snsLoginYn=N&returnUrl=">
+													<img src="/cubersc/templete/kstartup1/img/button_icon_01.png" style="vertical-align:middle;"/>
+													중기원패스 통합로그인
+												</a>
+											</li>
+										</ul>
+								</li>
+								</ul>
+						</div>
+					</div><!-- header_top -->
+					<div class="header_bottom">
+						<div class="content_inner clear">
+							<h1 class="logo">
+								<a href="/web/main/index.do" title="KSTARTUP" id="headerKstartupLogo">
+									<img src="/cubersc/templete/kstartup1/img/main/logo.png" class="pclogo" alt="KSTARTUP">
+									<img src="/cubersc/templete/kstartup1/img/main/mlogo.png" class="mlogo" alt="KSTARTUP">
+								</a>
+							</h1>
+							<nav id="menu_header_nav">
+								<div id="gnb" class="gnb_wrap">
+									<div class="bg"></div>
+									
+<ul class="gnb_depth1">
+	<li>
+		<a href='/web/contents/webFSBIPBANC.do'  title="사업소개"><span>사업소개</span></a><ul class="gnb_depth2">
+
+	<li>
+		<a href='/web/contents/webFSBIPBANC.do'  title="2026년 창업지원사업 통합공고">2026년 창업지원사업 통합공고</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webCMRCZN.do'  title="사업화">사업화</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webRND.do'  title="기술개발(R&amp;D)">기술개발(R&amp;D)</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFC_SP_NR.do'  title="시설ㆍ공간ㆍ보육 ">시설ㆍ공간ㆍ보육 </a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webMNT_CNS.do'  title="멘토링ㆍ컨설팅ㆍ교육">멘토링ㆍ컨설팅ㆍ교육</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webENT_NET.do'  title="행사ㆍ네트워크">행사ㆍ네트워크</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webBUSI_INTR_VIEW.do'  title="융자">융자</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webMNPW.do'  title="인력">인력</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webGLOBAL.do'  title="글로벌">글로벌</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/bizpbanc-ongoing.do'  title="사업공고"><span>사업공고</span></a><ul class="gnb_depth2">
+
+	<li>
+		<a href='/web/contents/bizpbanc-ongoing.do'  title="모집중">모집중</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/bizpbanc-deadline.do'  title="모집마감">모집마감</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webNOTICE_MATR.do'  title="알림마당"><span>알림마당</span></a><ul class="gnb_depth2">
+
+	<li>
+		<a href='/web/contents/webNOTICE_MATR.do'  title="공지사항">공지사항</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webKSTARTUP_ISSE_TRD.do'  title="K-Startup Issue &amp; Trend">K-Startup Issue &amp; Trend</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webCARD_NEWS.do'  title="카드뉴스">카드뉴스</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="창업정보">창업정보</a><ul class="gnb_depth3">
+
+	<li>
+		<a href='/web/contents/startupnews.do'  title="창업소식">창업소식</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_GUIDE.do'  title="사업 소식">사업 소식</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_SCS_CASE.do'  title="창업성공사례">창업성공사례</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webEXCENTRPINFO.do'  title="우수기업정보">우수기업정보</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_STATS_RSCH_DATA.do'  title="창업통계ㆍ연구자료">창업통계ㆍ연구자료</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webDFIDT_TCHN_INTRD.do'  title="방산정보제공">방산정보제공</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="혁신창업생태계">혁신창업생태계</a><ul class="gnb_depth3">
+
+	<li>
+		<a href='/web/contents/webENVR_FCTR.do'  title="환경요인">환경요인</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webACTVT_ABLT.do'  title="활동역량">활동역량</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webOTC_CRTN.do'  title="성과창출">성과창출</a>
+	</li>
+</ul>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFAQ.do'  title="고객센터"><span>고객센터</span></a><ul class="gnb_depth2">
+
+	<li>
+		<a href='/web/contents/webFAQ.do'  title="FAQ">FAQ</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webDSCSN_MNG.do'  title="상담하기">상담하기</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="온라인 매뉴얼">온라인 매뉴얼</a><ul class="gnb_depth3">
+
+	<li>
+		<a href='/web/contents/webNMMN.do'  title="일반 매뉴얼">일반 매뉴얼</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFBMN.do'  title="창업사업 시스템 매뉴얼">창업사업 시스템 매뉴얼</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='#none'  title="신고센터">신고센터</a><ul class="gnb_depth3">
+
+	<li>
+		<a href='/web/contents/webFND_RGLT_CVL_MAIN.do'  title="창업규제신문고">창업규제신문고</a>
+	</li>
+
+	<li>
+		<a href='https://www.kvic.or.kr/customer-center/report/vc-unfair-report' target='_blank' title='벤처투자 부당행위 신고 바로가기 [새창으로 열림]' >벤처투자 부당행위 신고</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webRFRR.do'  title="자료실">자료실</a>
+	</li>
+</ul>
+	</li>
+</ul></div>
+								<div class="bg_wrap" id="menu_header_wrap">
+									<!-- <span class="bg_txt">국민과 함께 창업의 미래를 여는<br />혁신창업 파트너</span> -->
+									<a href="https://youtu.be/ZppucEau7yo?si=-f64SnyPs3PxDdMJ" target="_blank" title="새창 열기">
+										<img src="/cubersc/templete/kstartup1/img/sub_menu-bg_2.png" alt="#">
+									</a>
+								</div>
+							</nav>
+							<ul class="util_wrap">
+								<!-- <li class="login"><a href="#"><span class="blind">로그인</span></a></li> -->
+								<!--로그인후-->
+								<!--<li class="mypage"><button type="button" class="btn-maypage"><span class="blind">마이페이지</span></button>
+					<ul class="my_2dep">
+						<li><a href="#">로그아웃</a></li>
+						<li><a href="#">마이페이지</a></li>
+					</ul>
+				</li>-->
+								<li class="btn-search">
+									<!-- <button type="button" class="btn-search" onclick="javascript:fn_open_search_wrap();">
+										<span class="blind">검색하기</span>
+									</button> -->
+									<a id="searchOpen" href="javascript:fn_open_search_wrap();"><i class="xi-search"></i><span class="blind">검색하기</span></a>
+								</li>
+								<li class="btn_pc btn-allmenu">
+									<!-- <button type="button" class="btn-allmenu">
+										<span class="blind">전체 메뉴열기</span>
+									</button> -->
+									<a id="searchOpenAll"  href="#"><i class="xi-bars"></i><span class="blind">전체 메뉴 열기</span></a>
+								</li>
+								<li class="btn_m">
+									<a class="btn-allmenu_m hmbrgr" title="전체 메뉴 열기">
+    									<i class="xi-bars"></i><span class="blind">전체 메뉴 열기</span>
+    								</a>
+									<!-- <a class="btn-allmenu_m hmbrgr" title="전체 메뉴 열기">
+										<span class="blind">전체 메뉴 열기</span>
+									</a> -->
+								</li>
+							</ul>
+						</div>
+						<!--/content_inner-->
+						<div class="search_wrap" id="tot_search_wrap">
+							<div class="search clear">
+								<div class="sch_inner">
+									<div class="sch_input">
+									   <form name="searchForm" id="searchForm" method="POST" action="javascript:void(0)">
+											<fieldset>
+												<legend class="blind">검색</legend>
+												<span class="blind"><label for="qt">검색</label></span>
+												<input type="text" name="qt" id="qt" title="검색어 입력" placeholder="검색어를 입력하세요">
+												<button type="submit" class="btnSrch" title="검색" onclick="toSearch()">
+													<i class="xi-search"></i>
+													<span class="blind">검색</span>
+												</button>										
+											</fieldset>
+										</form>
+									</div>
+								</div>
+								<div class="sch_close">
+									<button type="button" class="sch_closebtn">
+										<i class="xi-close"></i>
+										<span class="blind">검색창 닫기</span>
+									</button>
+								</div>
+							</div>
+							<div id="keywordDiv">
+							</div>
+						</div>
+						<div id="bg"></div>
+						<!--/seach_wrap-->
+					</div><!-- /header_bottom -->
+				</div><!-- /header_inner -->
+			<!-- </div> -->
+			<!-- /header_wrap -->
+
+			<!--전체카테고리-->
+			<div class="allmenu_Wrap">
+				<div class="allmenu">
+					
+<ul class="all_1depth clear">
+	<li>
+		<span><a href='/web/contents/webFSBIPBANC.do'  title="사업소개">사업소개</a></span><ul class="all_2depth 2depth01">
+
+	<li>
+		<a href='/web/contents/webFSBIPBANC.do'  title="2026년 창업지원사업 통합공고">2026년 창업지원사업 통합공고</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webCMRCZN.do'  title="사업화">사업화</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webRND.do'  title="기술개발(R&amp;D)">기술개발(R&amp;D)</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFC_SP_NR.do'  title="시설ㆍ공간ㆍ보육 ">시설ㆍ공간ㆍ보육 </a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webMNT_CNS.do'  title="멘토링ㆍ컨설팅ㆍ교육">멘토링ㆍ컨설팅ㆍ교육</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webENT_NET.do'  title="행사ㆍ네트워크">행사ㆍ네트워크</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webBUSI_INTR_VIEW.do'  title="융자">융자</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webMNPW.do'  title="인력">인력</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webGLOBAL.do'  title="글로벌">글로벌</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<span><a href='/web/contents/bizpbanc-ongoing.do'  title="사업공고">사업공고</a></span><ul class="all_2depth 2depth02">
+
+	<li>
+		<a href='/web/contents/bizpbanc-ongoing.do'  title="모집중">모집중</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/bizpbanc-deadline.do'  title="모집마감">모집마감</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<span><a href='/web/contents/webNOTICE_MATR.do'  title="알림마당">알림마당</a></span><ul class="all_2depth 2depth05">
+
+	<li>
+		<a href='/web/contents/webNOTICE_MATR.do'  title="공지사항">공지사항</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webKSTARTUP_ISSE_TRD.do'  title="K-Startup Issue &amp; Trend">K-Startup Issue &amp; Trend</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webCARD_NEWS.do'  title="카드뉴스">카드뉴스</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="창업정보">창업정보</a><ul class="all_3depth">
+
+	<li>
+		<a href='/web/contents/startupnews.do'  title="창업소식">창업소식</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_GUIDE.do'  title="사업 소식">사업 소식</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_SCS_CASE.do'  title="창업성공사례">창업성공사례</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webEXCENTRPINFO.do'  title="우수기업정보">우수기업정보</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFND_STATS_RSCH_DATA.do'  title="창업통계ㆍ연구자료">창업통계ㆍ연구자료</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webDFIDT_TCHN_INTRD.do'  title="방산정보제공">방산정보제공</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="혁신창업생태계">혁신창업생태계</a><ul class="all_3depth">
+
+	<li>
+		<a href='/web/contents/webENVR_FCTR.do'  title="환경요인">환경요인</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webACTVT_ABLT.do'  title="활동역량">활동역량</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webOTC_CRTN.do'  title="성과창출">성과창출</a>
+	</li>
+</ul>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<span><a href='/web/contents/webFAQ.do'  title="고객센터">고객센터</a></span><ul class="all_2depth 2depth06">
+
+	<li>
+		<a href='/web/contents/webFAQ.do'  title="FAQ">FAQ</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webDSCSN_MNG.do'  title="상담하기">상담하기</a>
+	</li>
+
+	<li>
+		<a href='#none'  title="온라인 매뉴얼">온라인 매뉴얼</a><ul class="all_3depth">
+
+	<li>
+		<a href='/web/contents/webNMMN.do'  title="일반 매뉴얼">일반 매뉴얼</a>
+	</li>
+
+	<li>
+		<a href='/web/contents/webFBMN.do'  title="창업사업 시스템 매뉴얼">창업사업 시스템 매뉴얼</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='#none'  title="신고센터">신고센터</a><ul class="all_3depth">
+
+	<li>
+		<a href='/web/contents/webFND_RGLT_CVL_MAIN.do'  title="창업규제신문고">창업규제신문고</a>
+	</li>
+
+	<li>
+		<a href='https://www.kvic.or.kr/customer-center/report/vc-unfair-report' target='_blank' title='벤처투자 부당행위 신고 바로가기 [새창으로 열림]' >벤처투자 부당행위 신고</a>
+	</li>
+</ul>
+	</li>
+
+	<li>
+		<a href='/web/contents/webRFRR.do'  title="자료실">자료실</a>
+	</li>
+</ul>
+	</li>
+</ul><div class="allmenuLogo"><img src="/cubersc/templete/kstartup1/img/logo.png" alt="K-STARTUP"></div>
+				</div>
+				<!-- 개인화설정 미사용으로 주석
+				<div class="m_setup"><button class="btn_per-set">개인화설정</button></div> -->
+				<div class="menu_tit"><button type="button" class="allclose"><i class="blind">전체메뉴닫기</i></button></div>
+				<div class="allmenubg"></div>
+			</div>
+
+  <!-- 메세지창 팝업 -->
+  <div class="messagePopup" style="" id="messagePopup">
+  </div>
+
+  <!-- 알림공지 팝업 -->
+  <div class="layerPopup notifi_pop" style="display:none;" id="notiPop">
+  </div>
+  
+  <!-- 간편로그인 팝업 -->
+  <div class="layerPopup qlogin" style="display:none;" id="qlogin">
+  <div class="deemed"></div>
+    <div class="layerWrap width850">
+      <div class="site_pop-wrap ">
+        <div class="pop_wrap">
+          <div class="tit_wrap">
+            <p class="tit">중소벤처24 통합로그인 사이트 </p>
+            <p class="desc">한 번의 로그인으로 중소벤처기업부 모든 사이트를 바로 이용할 수 있습니다.</p>
+          </div>
+          <div class="con_wrap">
+            <div class="inner">
+              <div class="link_box-wrap">
+                <ul class="link_box-list">
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/main/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">중소벤처24</span>
+                        <span class="site_desc">증명서 및 사업신청 통화서비스 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=edu" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">소상공인지식배움터</span>
+                        <span class="site_desc">소상공인 단계별 맞춤형 교육 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.ultari.go.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">기술보호울타리</span>
+                        <span class="site_desc">기술보호 정부사업 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.bizinfo.go.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">기업마당</span>
+                        <span class="site_desc">중소기업 지원정책 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://plus.auri.go.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">산학연플러스</span>
+                        <span class="site_desc">산학연 협력 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=sg" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">상권정보시스템</span>
+                        <span class="site_desc">업종별 상권분석 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sso.sbiz.or.kr/magicsso/requestConnect.jsp?RelayState=/sso/agentLoginAction.do?reqSite=sbiz" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">소상공인마당</span>
+                        <span class="site_desc">창업 및 운영 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smart-factory.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">스마트공장사업관리시스템</span>
+                        <span class="site_desc">스마트공장 시스템 사업 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smtech.go.kr/front/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">중소기업 기술개발사업<br> 종합관리시스템</span>
+                        <span class="site_desc">기술개발지원사업 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/sanhakin/magicsso/requestConnect.jsp?RelayState=/sanhakin/connApi/connClient.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">중소기업 인력지원사업<br> 종합관리시스템</span>
+                        <span class="site_desc">인력 지원사업 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://sminfo.mss.go.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">중소기업현황정보시스템</span>
+                        <span class="site_desc">중소기업확인서 신청 및 발급 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.kosmes.or.kr/magicsso/requestConnect.jsp" target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">중소벤처기업진흥공단</span>
+                        <span class="site_desc">기업 자금 운영지원 정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://www.smes.go.kr/binet/magicsso/requestConnect.jsp?RelayState=https://www.smes.go.kr/binet/connApi/connClient.jsp"  target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">창업보육센터<br> 네트워크시스템</span>
+                        <span class="site_desc">창업지원 종합정보 제공</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.k-startup.go.kr/magicsso/requestAuthEx.jsp?RelayState=https://cert.k-startup.go.kr/magicsso/requestConnect.jsp?RelayState=/uat/uia/ssoLoginByCi.do"  target="_blank">
+                      <div class="text_box">
+                        <span class="site_tit">창업기업 확인시스템</span>
+                        <span class="site_desc">창업기업 확인시스템</span>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="text_box-wrap">
+                <ul class="text_list">
+                  <li>
+                    중소벤처24 통합로그인 사이트는 중소벤처기업부 각 사이트를 한번의 회원 인증으로 편리하게
+                    이용할 수 있도록 하는 통합 인증(Single Sign On) 서비스입니다.
+                  </li>
+                  <li>
+                    중소벤처24 통합회원으로 가입하시면 보다 쉽고 빠르게 사이트를 이용하실 수 있습니다.
+                  </li>
+                </ul>
+                <a href="https://www.smes.go.kr/main/mber/selectMemberType" target="_blank" class="btn_sign-up btn_bn-bl">중소벤처24 통합회원 가입하기</a>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn_pop-close">
+            <span class="blind">창닫기</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div></div>
+			</header>
+			<div class="sub_topWrap">
+   <div class="pathWrap">
+      <div class="path_bar">
+         <div class="path">
+            <div class="path_home">
+               <a href="/web/main/index.do">
+                  <span class="blind">홈</span>
+               </a>
+            </div>
+            <ol class="path_list">
+		               <li class="path_item n1">
+		                  <button type="button" class="path_button" id="tabMenuBtn1">
+		                     알림마당</button>
+		                  <!--현재 페이지의 1차메뉴명-->
+		                  <div class="path_panel basic">
+		                           <ul class="basic_list">
+		                              <li class="basic_item">
+		                                 <a class="basic_anchor" href="javascript:void(0);"
+		                                    onclick="getTabMenu('webBUSI_INTR','사업소개', 'depth1')" title="사업소개">사업소개</a>
+		                              </li>
+		                              <li class="basic_item">
+		                                 <a class="basic_anchor" href="javascript:void(0);"
+		                                    onclick="getTabMenu('announcement','사업공고', 'depth1')" title="사업공고">사업공고</a>
+		                              </li>
+		                              <li class="basic_item">
+		                                 <a class="basic_anchor" href="javascript:void(0);"
+		                                    onclick="getTabMenu('webNOTICE_YRD','알림마당','depth1')" title="알림마당">알림마당</a>
+		                              </li>
+		                              <li class="basic_item">
+		                                 <a class="basic_anchor" href="javascript:void(0);"
+		                                    onclick="getTabMenu('webACTSUPT','법률지원','depth1')" title="알림마당">법률지원</a>
+		                              </li>
+		                              <li class="basic_item">
+		                                 <a class="basic_anchor" href="javascript:void(0);"
+		                                    onclick="getTabMenu('webCUST_CENTER','고객센터','depth1')" title="고객센터">고객센터</a>
+		                              </li>
+		                           </ul>
+		                        </div>
+		                     </li>
+		               <li class="path_item n2">
+		                        <button type="button" class="path_button" id="tabMenuBtn2">창업정보</button>
+		                        <!--현재 페이지의 2차메뉴명-->
+		                        <div class="path_panel basic">
+		                           <ul class="basic_list" id="tabMenuUl2">
+		                              <li class="basic_item">
+		                                          <a class="basic_anchor" href="/web/contents/webNOTICE_MATR.do" title="공지사항">공지사항</a>
+		                                       </li>
+		                                    <li class="basic_item">
+		                                          <a class="basic_anchor" href="/web/contents/webKSTARTUP_ISSE_TRD.do" title="K-Startup Issue & Trend">K-Startup Issue & Trend</a>
+		                                       </li>
+		                                    <li class="basic_item">
+		                                          <a class="basic_anchor" href="/web/contents/webCARD_NEWS.do" title="카드뉴스">카드뉴스</a>
+		                                       </li>
+		                                    <li class="basic_item">
+		                                          <a class="basic_anchor" href="javascript:void(0);"
+		                                             onclick="getTabMenu('webFND_INFO','창업정보','depth2')" title="창업정보">창업정보</a>
+		                                       </li>
+		                                    <li class="basic_item">
+		                                          <a class="basic_anchor" href="/web/contents/webDFIDT_TCHN_INTRD.do" title="방산정보제공">방산정보제공</a>
+		                                       </li>
+		                                    <li class="basic_item">
+		                                          <a class="basic_anchor" href="javascript:void(0);"
+		                                             onclick="getTabMenu('webINNO_FND_ECS','혁신창업생태계','depth2')" title="혁신창업생태계">혁신창업생태계</a>
+		                                       </li>
+		                                    </ul>
+		                        </div>
+		                     </li>
+		                     <li class="path_item n3">
+		                        <button type="button" class="path_button" id="tabMenuBtn3">사업 소식</button>
+		                        <!--현재 페이지의 3차메뉴명-->
+		                        <div class="path_panel basic">
+		                           <ul class="basic_list" id="tabMenuUl3">
+		                              <li class="basic_item">
+		                                   	 		<a class="basic_anchor" href="/web/contents/startupnews.do" title="창업소식">창업소식</a>
+		                                 		</li>
+		                                    <li class="basic_item">
+		                                   	 		<a class="basic_anchor" href="/web/contents/webFND_GUIDE.do" title="사업 소식">사업 소식</a>
+		                                 		</li>
+		                                    <li class="basic_item">
+		                                   	 		<a class="basic_anchor" href="/web/contents/webFND_SCS_CASE.do" title="창업성공사례">창업성공사례</a>
+		                                 		</li>
+		                                    <li class="basic_item">
+		                                   	 		<a class="basic_anchor" href="/web/contents/webEXCENTRPINFO.do" title="우수기업정보">우수기업정보</a>
+		                                 		</li>
+		                                    <li class="basic_item">
+		                                   	 		<a class="basic_anchor" href="/web/contents/webFND_STATS_RSCH_DATA.do" title="창업통계ㆍ연구자료">창업통계ㆍ연구자료</a>
+		                                 		</li>
+		                                    </ul>
+		                        </div>
+		                     </li>
+		                  </ol>
+            	</div>
+      </div>
+   </div>
+</div>
+
+<script>
+	jQuery(function() {
+		/* getTabMenu('webSUBMAIN','마이페이지', 'depth2'); */
+	});
+</script><!-- //header  -->
+
+	<div id="container">
+		<div class="sub_titWrap">
+				<div class="tit_area">
+					<h2>
+						사업 소식</h2>
+					<div class="tit2">
+							기술창업을 준비중인 창업자를 위한 다양한 컨텐츠를 제공합니다.</div>
+					</div>
+				<div class="social">
+					<div class="social_inner">
+						<button class="btn_sns-share desktophide">공유하기</button>
+						<div class="social_list-wrap" >
+							<a href="javascript:void(0)" class="btn_url" onclick="copyURL();">URL복사</a>
+							<ul class="clear">
+								<li class="desktop">
+									<a href="#none" onclick="btnPrint();"><span class="blind">인쇄</span></a>
+								</li>
+								<li>
+									<a href="#none" id="facebookId" title="새창열림"><span class="blind">페이스북</span></a>
+								</li>
+								<li>
+									<a href="#none" id="twitterId" title="새창열림"><span class="blind">트위터</span></a>
+								</li>
+								<li>
+									<a href="#none" id="kakaoId" title="새창열림"><span class="blind">카카오톡</span></a>
+								</li>
+								<li id="id_rss">
+									<a href="#none" onclick="getRSS(); return false;"><span class="blind">RSS 피드</span></a>
+								</li>
+								<li>
+									<a href="#none" onclick="myScrapSave('')"><span class="blind">스크랩</span></a>
+								</li>
+							</ul>
+							<button class="btn_sns-close desktophide">닫기</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		<script>
+
+	function getRSS() {
+	    alert("해당 페이지는 RSS를 지원하지 않습니다.");
+	}
+
+</script>
+			<div class="content_wrap">
+				<div class="content">
+		<div id="contentViewHtml">
+		<script type="text/javascript">
+//<[[!CDATA[
+	$(document).ready(function(){
+		var count = 0;
+		$('th').each(function(){
+			if ( $(this).css('display') == 'none'){
+			}else{
+				count++;
+			}
+			$('#noData').attr('colspan',count);
+		});
+		
+		/* 웹접근성 */
+		$('.view_tap li').each(function() {
+			if($(this).hasClass("act")) {
+				if($(this).hasClass("box_type")) {
+					$(this).find("span").html("갤러리형으로 보기 선택됨");
+					$("#heading").text("갤러리형으로 보기");
+				} else {
+					$(this).find("span").html("리스트형으로 보기 선택됨");
+					$("#heading").text("리스트형으로 보기");
+				}
+			}
+		});
+		
+		$(".view_tap").click(function() {
+			$('.view_tap li').each(function() {
+				if($(this).hasClass("box_type")) {
+					$(this).find("span").html("갤러리형으로 보기");
+				}
+				if($(this).hasClass("list_type")) {
+					$(this).find("span").html("리스트형으로 보기");
+				}
+				
+				if($(this).hasClass("act")) {
+					if($(this).hasClass("box_type")) {
+						$(this).find("span").html("갤러리형으로 보기 선택됨");
+						$("#heading").text("갤러리형으로 보기");
+					} else {
+						$(this).find("span").html("리스트형으로 보기 선택됨");
+						$("#heading").text("리스트형으로 보기");
+					}
+				}
+			});
+		});
+		/*-- 웹접근성 */
+	})
+
+	console.log("이미지카드형");
+	
+	var queryString = "&page=1&viewCount=16&id=&schBdcode=&schGroupCode=&bdExt9=&bdExt10=&bdExt11=&bdUseyn=";
+
+	/* 글 조회 화면 function */
+	function fn_goView(id, notice) {
+		var tmpQuery = queryString;
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "schM", "view");
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "id", id);
+
+		if (notice) {
+			//tmpQuery += "&notice="+notice;
+		}
+
+		//location.href="/user/board/webFND_GUIDE_view_fnd_guide.do?" + tmpQuery;
+		location.href="?" + tmpQuery;
+	}
+
+	/* pagination 페이지 링크 function */
+	function fn_egov_link_page(pageNo){
+		location.href="?" + ItgJs.fn_replaceQueryString(queryString, "page", pageNo);
+	}
+
+	function fn_orderby(fld, orderby){
+		var tmpQuery = queryString;
+		var f = document.listForm;
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "ordFld", fld);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "ordBy", orderby);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "viewCount", f.viewCount.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "schFld", f.schFld.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "schStr", f.schStr.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "page", "1");
+
+		location.href="?" + tmpQuery;
+	}
+
+	function fn_search(){
+		var tmpQuery = queryString;
+		var f = document.listForm;
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "viewCount", f.viewCount.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "schFld", f.schFld.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "schStr", f.schStr.value);
+
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "page", "1");
+
+		location.href="?" + tmpQuery;
+	}
+
+	function fn_viewcount(){
+		var tmpQuery = queryString;
+		var f = document.listForm;
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "viewCount", f.viewCount.value);
+		tmpQuery = ItgJs.fn_replaceQueryString(tmpQuery, "page", "1");
+
+		location.href="?" + tmpQuery;
+	}
+
+
+var prevOpenCopyUrlPopupFocusElement;
+	function getRSS(){
+		console.log("user_imageCard_list... getRSS()");
+		prevOpenCopyUrlPopupFocusElement = document.activeElement;
+		//window.open("./rss/webFND_GUIDE.do");
+		var url = location.origin + '/web/contents' + '/rss/webFND_GUIDE.do';
+		$('#copytarget').val(url);
+		var copyUrlPopup = document.querySelector(".copyUrlPopup");
+		copyUrlPopup.style.display = "block";
+		setTabInnerLayerPopup("copyUrlPopup");
+	}
+
+
+
+function charCheck(ele){
+	var regExp = /[~!@#$%^&*\()\-=+_'\;<>\/.\`:\"\\,\[\]?|{}]/gi;
+	if(regExp.test($(ele).val())){
+		alert("특수문자는 입력하실 수 없습니다.");
+		$(ele).val($(ele).val().substring(0, $(ele).val().length - 1)); //특수문자를 지우는 구문
+	}
+}
+//]]>
+</script>
+
+			<div class="content_wrap">
+				<div class="content">
+					<div class="board_wrap">
+						<form name="listForm" method="post" onsubmit="gkfnSearch();return false;">
+							<fieldset>
+								<div class="board_schbox">
+									<div class="sch_select">
+										<label for="schFld"><span class="blind">검색 조건선택</span></label>
+										<select name="schFld" ID="schFld" title="검색 조건선택">
+											<option value="0" >전체</option>
+											<option value="1" >제목</option>
+											<option value="2" >내용</option>
+										</select>
+									</div>
+									<div class="sch_select"><label for="schCat"><span class="blind">분류 선택</span></label><select id="schCat" title="분류" onchange="gkfnFilter(this.value)"><option value="">분류 전체</option><option value="guide">진출 가이드북</option><option value="policy">정책 활동</option><option value="news">기타 소식</option></select></div><div class="sch_inp">
+										<label for="schStr"><span class="blind">검색어 입력</span></label>
+										<input type="text" name="schStr" ID="schStr" value="" onkeyup="charCheck(this);" onkeydown="charCheck(this);" title="검색어 입력" placeholder="검색어를 입력하세요">
+										<button type="submit" class="btn_bn-bl">검색</button>
+									</div>
+								</div>
+							</fieldset>
+						</form>
+						<div class="board com">
+							<div class="board_top">
+								<div class="board_cout">
+									총 <span class="blue">3</span>건
+								</div>
+								<ul class="view_tap">
+									<li class="box_type act"><button type="button"><span class="blind">갤러리형으로 보기</span></button></li>
+									<li class="list_type"><button type="button"><span class="blind">리스트형으로 보기</span></button></li>
+								</ul>
+							</div>
+							<h3 class="hidden" id="heading"></h3>
+							<div class="board_type">
+                                <div id="gkfnList">
+<ul class="gallery_list fnd_guide" id="gkfnGallery">
+<li data-cat="guide"><a href="#none" onclick="gkfnView(1);return false;" title="인도 진출 가이드북 배포">
+<div class="thumb"><img src="data:image/png;base64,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" alt="인도 진출 가이드북 표지"/></div>
+<div class="gallery_info"><div class="gallery_tit"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#e7efff;color:#2f6df0">진출 가이드북</span>인도 진출 가이드북 배포</div>
+<div class="date_wrap"><div class="date">2026-06-15</div><div class="view"><span class="blind">조회수</span><span>342</span></div></div></div>
+<div class="over_wrap"><div class="over_inner"><p class="over_tit">인도 진출 가이드북 배포</p><p class="over_txt"></p><p class="link_btn">바로가기</p></div></div>
+</a></li>
+<li data-cat="policy"><a href="#none" onclick="gkfnView(2);return false;" title="GKFN 인도 정책 제안서">
+<div class="thumb"><img src="data:image/png;base64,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" alt="인도 정책 제안서 표지"/></div>
+<div class="gallery_info"><div class="gallery_tit"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#fdeed8;color:#c4860f">정책 활동</span>GKFN 인도 정책 제안서</div>
+<div class="date_wrap"><div class="date">2026-06-05</div><div class="view"><span class="blind">조회수</span><span>187</span></div></div></div>
+<div class="over_wrap"><div class="over_inner"><p class="over_tit">GKFN 인도 정책 제안서</p><p class="over_txt"></p><p class="link_btn">바로가기</p></div></div>
+</a></li>
+<li data-cat="news"><a href="#none" onclick="gkfnView(3);return false;" title="GKFN 뉴델리 포럼 개최 보도자료">
+<div class="thumb"><img src="data:image/png;base64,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" alt="GKFN 뉴델리 포럼 보도자료"/></div>
+<div class="gallery_info"><div class="gallery_tit"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#e4f6ec;color:#1f9d57">기타 소식</span>[보도자료] GKFN 뉴델리 포럼 개최</div>
+<div class="date_wrap"><div class="date">2026-06-16</div><div class="view"><span class="blind">조회수</span><span>503</span></div></div></div>
+<div class="over_wrap"><div class="over_inner"><p class="over_tit">GKFN 뉴델리 포럼 개최</p><p class="over_txt"></p><p class="link_btn">바로가기</p></div></div>
+</a></li>
+</ul>
+<p id="gkfnEmpty" style="display:none;text-align:center;padding:70px 0;color:#999">해당 분류의 게시물이 없습니다.</p>
+</div>
+
+<div id="gkfnD1" class="gkfnDetail" style="display:none;padding:6px 4px 30px">
+<button onclick="gkfnBack()" style="background:none;border:1px solid #d4dae3;border-radius:6px;padding:7px 14px;font-size:13px;cursor:pointer;color:#3f6ad8">← 목록</button>
+<h3 style="font-size:21px;margin:16px 0 4px;color:#222"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#e7efff;color:#2f6df0">진출 가이드북</span>인도 진출 가이드북 배포</h3>
+<div style="color:#888;font-size:13px;border-bottom:1px solid #eee;padding-bottom:12px;margin:14px 0 16px">등록일 2026-06-15 · 조회수 342</div>
+<p style="font-size:15px;color:#333;margin:0">인도진출 가이드북입니다.</p>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #d9dee6;border-radius:8px;padding:14px 16px;background:#f8fafc;margin-top:18px;max-width:500px"><span style="font-size:22px">📎</span><div style="flex:1"><b style="font-size:14px">GKFN_인도진출가이드북.pdf</b><div style="font-size:12px;color:#888">PDF · 4.2MB</div></div><a href="file:///C:/Users/hi/Desktop/0602/ENTER_INDIA_가이드북.html" target="_blank" style="background:#1e5fd8;color:#fff;border-radius:7px;padding:9px 18px;font-size:13px;text-decoration:none;white-space:nowrap">다운로드</a></div>
+</div>
+
+<div id="gkfnD2" class="gkfnDetail" style="display:none;padding:6px 4px 30px">
+<button onclick="gkfnBack()" style="background:none;border:1px solid #d4dae3;border-radius:6px;padding:7px 14px;font-size:13px;cursor:pointer;color:#3f6ad8">← 목록</button>
+<h3 style="font-size:21px;margin:16px 0 4px;color:#222"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#fdeed8;color:#c4860f">정책 활동</span>GKFN 인도 정책 제안서</h3>
+<div style="color:#888;font-size:13px;border-bottom:1px solid #eee;padding-bottom:12px;margin:14px 0 16px">등록일 2026-06-05 · 조회수 187</div>
+<p style="font-size:15px;line-height:1.8;color:#333;margin:0">인도 진출 한인 창업가의 현장 의견을 모아 작성한 정책 제안서입니다. 법인 설립·세무·채용 등 주요 애로사항과 건의사항을 담았습니다.</p>
+<div style="display:flex;align-items:center;gap:12px;border:1px solid #d9dee6;border-radius:8px;padding:14px 16px;background:#f8fafc;margin-top:18px;max-width:500px"><span style="font-size:22px">📎</span><div style="flex:1"><b style="font-size:14px">GKFN_인도_정책제안서.pdf</b><div style="font-size:12px;color:#888">PDF · 2.1MB</div></div><a href="#none" onclick="alert('프로토타입: 실제 PDF 연결 예정');return false;" style="background:#1e5fd8;color:#fff;border-radius:7px;padding:9px 18px;font-size:13px;text-decoration:none;white-space:nowrap">다운로드</a></div>
+</div>
+
+<div id="gkfnD3" class="gkfnDetail" style="display:none;padding:6px 4px 30px">
+<button onclick="gkfnBack()" style="background:none;border:1px solid #d4dae3;border-radius:6px;padding:7px 14px;font-size:13px;cursor:pointer;color:#3f6ad8">← 목록</button>
+<h3 style="font-size:21px;margin:16px 0 4px;color:#222"><span style="display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:2px 8px;margin-right:6px;background:#e4f6ec;color:#1f9d57">기타 소식</span>[보도자료] GKFN 뉴델리 포럼 개최</h3>
+<div style="color:#888;font-size:13px;border-bottom:1px solid #eee;padding-bottom:12px;margin:14px 0 16px">등록일 2026-06-16 · 조회수 503</div>
+<img src="data:image/png;base64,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" alt="GKFN 뉴델리 포럼" style="max-width:100%;width:520px;border-radius:8px;border:1px solid #e3e8ef;margin-bottom:18px">
+<p style="font-size:14px;line-height:1.9;color:#333;margin:0">코리아스타트업포럼(이하 코스포)이 운영하는 글로벌 K-파운더 네트워크(GKFN)는 2026년 6월 15일 인도 뉴델리에서 「글로벌 K-파운더 네트워크 포럼 인디아」를 개최했다.<br><br>이번 포럼에는 인도에 진출한 한인 창업가와 현지 파트너, 투자사 관계자 등이 참석해 현지 진출 노하우를 공유하고 상호 협력 방안을 논의했다. 이 자리에서 코스포는 현지 핵심 파트너와 업무협약(MOU)을 체결하고, 인도 진출 희망 기업을 위한 「인도 진출 가이드북」을 공개했다.<br><br>GKFN은 미국·유럽·인도·싱가포르·중국·일본 6개 핵심 권역을 중심으로 한인 창업가 네트워크를 지속 확대해 나갈 계획이다.<br><br>문의 : GKFN 운영사무국 (코리아스타트업포럼 글로벌팀)</p>
+</div>
+<script>
+function gkfnView(n){document.getElementById('gkfnList').style.display='none';document.querySelectorAll('.gkfnDetail').forEach(function(d){d.style.display='none';});document.getElementById('gkfnD'+n).style.display='block';window.scrollTo({top:0,behavior:'smooth'});}
+function gkfnBack(){document.querySelectorAll('.gkfnDetail').forEach(function(d){d.style.display='none';});document.getElementById('gkfnList').style.display='block';}
+function gkfnFilter(cat){var lis=document.querySelectorAll('#gkfnGallery li[data-cat]');var n=0;lis.forEach(function(li){var s=(cat===''||li.getAttribute('data-cat')===cat);li.style.display=s?'':'none';if(s)n++;});var e=document.getElementById('gkfnEmpty');if(e)e.style.display=(n===0)?'block':'none';var c=document.querySelector('.board_cout .blue');if(c)c.textContent=n;gkfnBack();}
+function gkfnSearch(){var q=(document.getElementById('schStr').value||'').trim();var lis=document.querySelectorAll('#gkfnGallery li[data-cat]');var n=0;lis.forEach(function(li){var t=li.querySelector('.gallery_tit').textContent;var s=(q===''||t.indexOf(q)>-1);li.style.display=s?'':'none';if(s)n++;});var c=document.querySelector('.board_cout .blue');if(c)c.textContent=n;return false;}
+</script>
+								<div class="paginate">
+									<!-- paginate -->
+									<a href="#none" class="active" title="현재 페이지">1</a><a href="#none" onclick="fn_egov_link_page(2); return false;" title="2 페이지로 이동">2</a>
+<!-- //paginate -->
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+</div>
+		</div>
+	</div>
+	</div>
+<!-- </div> -->
+	<!-- footer -->
+	<div class="footer_area">
+		<footer>
+			<div class="footer-wrap">
+				<div class="footer_middle">
+   <div class="middle_inner">
+      <ul class="middle_L">
+         <li>
+            <a href="/web/contents/webPRVC_PRCS_PLCY.do" style="color:#DA0021;">개인정보처리방침</a>
+         </li>
+         <li>
+            <a href="/web/contents/webUTILZTN_STPL.do">이용약관</a>
+         </li>
+      </ul>
+      <div class="letter">
+         <button type="button" onclick="openNews_letter()" id="footerLastButton">뉴스레터 신청하기</button>
+      </div>
+   </div>
+</div>
+<div class="footer_bottom">
+   <div class="footer_inner clear">
+      <div class="f_logo">
+         <img src="/cubersc/templete/kstartup1/img/f_kogo1.jpg" class="f_logo1" alt="중소벤처기업부" id="dblclick">
+         <img src="/cubersc/templete/kstartup1/img/f_kogo2.jpg" class="f_logo2" alt="창업진흥원">
+      </div>
+      <div class="f_content">
+         <p>주소 : 우) 30141 세종특별자치시 집현중앙7로 16 (집현동 1010-1번지) 창업진흥원 대표번호 : 국번없이 1357+4(창업), 5(모두의창업)</p>
+         <p>©2022 BY 중소벤처기업부 창업진흥원. ALL RIGHTS RESERVED.</p>
+         <!-- <div class="wa_mark" style="padding-right: 50px;"><img alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)" src="/cubersc/templete/kstartup1/img/wa_mark.png"></div> -->
+      </div>
+   </div>
+</div>
+
+<script>
+jQuery(function(){
+	jQuery(document).on('dblclick', '#dblclick', function(){
+		window.sessionStorage.clear();
+		window.location.reload(true);
+		alert("강력 새로고침 되었습니다.");
+	});
+})
+</script>
+
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+	
+	<script type="text/javascript">
+		
+		if(!wcs_add) var wcs_add = {};
+		wcs_add["wa"] = "26a7fbda529b9c";
+		if(window.wcs) { wcs_do(); }
+	</script>
+	
+	<script type="text/javascript">
+		
+		var _AceGID = (function() {
+			var Inf = [ 'gtp11.acecounter.com', '8080', 'AH4A44719484070',
+					'AW', '0', 'NaPm,Ncisy', 'ALL', '0' ];
+			var _CI = (!_AceGID) ? [] : _AceGID.val;
+			var _N = 0;
+			var _T = new Image(0, 0);
+			if (_CI.join('.').indexOf(Inf[3]) < 0) {
+				_T.src = "https://" + Inf[0] + '/?cookie';
+				_CI.push(Inf);
+				_N = _CI.length;
+			}
+			return {
+				o : _N,
+				val : _CI
+			};
+		})();
+		var _AceCounter = (function() {
+			var G = _AceGID;
+			var _sc = document.createElement('script');
+			var _sm = document.getElementsByTagName('script')[0];
+			if (G.o != 0) {
+				var _A = G.val[G.o - 1];
+				var _G = (_A[0]).substr(0, _A[0].indexOf('.'));
+				var _C = (_A[7] != '0') ? (_A[2]) : _A[3];
+				var _U = (_A[5]).replace(/\,/g, '_');
+				_sc.src = 'https:' + '//cr.acecounter.com/Web/AceCounter_' + _C
+						+ '.js?gc=' + _A[2] + '&py=' + _A[4] + '&gd=' + _G
+						+ '&gp=' + _A[1] + '&up=' + _U + '&rd='
+						+ (new Date().getTime());
+				_sm.parentNode.insertBefore(_sc, _sm);
+				return _sc.src;
+			}
+		})();
+	</script>
+</div>
+		</footer>
+	</div>
+	<!-- //footer -->
+	<!--//wrap-->
+	<div class="layerPopup newsLetterPopup" style="display: none;" id="newsLetterPopup">
+		<form name="nttrCsntForm" id="nttrCsntForm1" method="post">
+		<input type="hidden" name="agrtYn" id="agrtYn"/>
+		<div class="deemed"></div>
+		<div class="layerWrap news_letter-pop">
+			<div class="pop_wrap">
+				<div class="tit_wrap">
+					<p class="tit"><span class="sky">K-Startup</span> 사업공고 및 정부의 창업뉴스를<br /> <span class="sky">메일로 받아보세요.</span>
+					</p>
+				</div>
+				<button type="button" class="btn_pop-close">
+					<span class="blind">창닫기</span>
+				</button>
+				<div class="con_wrap">
+					<div class="news_cont">
+						<p class="t_tit">뉴스레터 구독신청</p>
+						<p class="t_txt">(K-Startup회원일 경우 <span class="org">“마이페이지 회원 기본정보”</span>에서 이메일 수신동의)</p>
+						<div class="email_input-list-wrap">
+							<div class="box_inner">
+								<input type="hidden" name="rcptnEml" id="rcptnEml">
+								<label for="rcptnEml1"><span class="blind">이메일 아이디</span></label>
+								<input type="text" title="이메일 아이디 입력" placeholder="이메일 아이디" name="rcptnEml1" id="rcptnEml1">
+								<span>@</span>
+								<label for="rcptnEml2"><span class="blind">이메일 도메인</span></label>
+								<input type="text" title="이메일 도메인 직접입력" placeholder="이메일 도메인 직접입력" name="rcptnEml2" id="rcptnEml2">
+								<label for="domain"><span class="blind">이메일 도메인</span></label>
+								<select name="domain" id="domain" title="이메일 도메인 선택" onchange="fnDomainMove()">
+									<option value="user" class="option">이메일 도메인 직접입력</option>
+									<option value="gmail.com" class="option">gmail.com</option>
+									<option value="naver.com" class="option">naver.com</option>
+									<option value="daum.net" class="option">daum.net</option>
+									<option value="kakao.com" class="option">kakao.com</option>
+									<option value="hanmail.com" class="option">hanmail.com</option>
+									<option value="nate.com" class="option">nate.com</option>
+									<option value="hotmail.com" class="option">hotmail.com</option>
+									<option value="korea.com" class="option">korea.com</option>
+								</select>
+							</div>
+						</div>
+						<div class="bg_box">
+							<div class="box_inner">
+								<p class="box_tit"><span class="org">[필수]</span> 개인정보 수집/이용동의 </p>
+								<p class="box_txt">K-Startup은 메일링서비스 제공을 위해 최소한의 개인정보만을 보관/관리 하고 있습니다.</p>
+								<ul class="num_list">
+									<li><span class="num">1</span>개인정보수집 목적 : K-Startup의 뉴스레터 이메일 발송</li>
+									<li><span class="num">2</span>수집정보 : 이메일</li>
+									<li><span class="num">3</span>수집방법 : 홈페이지의 “뉴스레터 구독신청”을 통한 직접 입력방식</li>
+								</ul>
+							</div>
+						</div>
+						<div class="row_info-wrap">
+							<p class="info_txt">뉴스레터 구독 신청을 위한 최소한의 개인정보이므로 동의를 하셔야 신청이 가능합니다.</p>
+							<div class="radio_section">
+								<div class="radiobox_wrap">
+									<input type="radio" checked="checked" name="letter_radio" id="agree01" value="Y">
+									<label for="agree01">동의</label>
+								</div>
+								<div class="radiobox_wrap">
+									<input type="radio" name="letter_radio" id="agree02" value="N">
+									<label for="agree02">미동의</label>
+								</div>
+							</div>
+							<button class="btn_appli" type="button" onclick="applNwsLtr()">신청하기</button>
+						</div>
+					</div>
+					<div class="unsub_wrap">
+						<label for="cnclMail"><span class="blind">수신거부 시 이메일 주소 입력</span></label>
+						<input type="text" name="cnclMail" id="cnclMail" placeholder="“수신거부” 하시려면 신청하신 “이메일” 주소를 입력하세요" title="수신거부 시 이메일 주소 입력">
+						<button class="btn_bn-bk" type="button" onclick="cnclNwsLtr()">구독해지</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		</form>
+		<script type="text/javaScript">
+			$(function() {
+				$(".news_letter-pop .btn_pop-close").on("click", function(){
+					$("#agrtYn").val("");
+					$("#rcptnEml1").val("");
+					$("#rcptnEml2").val("");
+					$("#domain").val("");
+					$("#rcptnEml2").attr("disabled",false);
+					$("#cnclMail").val("");
+					focusedElementBeforeLayerPop.focus();
+				});
+			});
+			
+			function fnDomainMove(){
+				var selVal = $("#domain").val();
+				
+				if(selVal == "user"){
+					$("#rcptnEml2").val("");
+					$("#rcptnEml2").attr("disabled", false);
+				}else{
+					$("#rcptnEml2").val(selVal);
+					$("#rcptnEml2").attr("disabled", true);
+				}
+			}
+			
+			function applNwsLtr() {
+				var yn = $("#agrtYn").val('Y');
+				var domain = $("#domain").val();
+				var regEmail = /^([\w\.-]+)@([a-z\d\.-]+)\.([a-z\.]{2,6})$/;
+			//이메일 검사식
+				if(domain == "user") {
+					$("#rcptnEml").val($("#rcptnEml1").val()+"@"+$("#rcptnEml2").val());
+				}else{
+					$("#rcptnEml").val($("#rcptnEml1").val()+"@"+$("#domain").val());	
+				}
+				$("#agrtYn").val("Y");
+				if("N"==$("input[name=letter_radio]:checked").val()){
+					alert("개인정보 수집/이용 동의를 하셔야 뉴스레터 신청이 가능합니다.");
+					return;
+				}
+				if(!regEmail.test($("#rcptnEml").val())){
+					alert("구독신청 이메일이 형식에 맞지 않습니다.");
+					$("#rcptnEml1").focus();
+					return;
+				}
+				insertNttrCsnt();
+			};
+			
+			function cnclNwsLtr() {
+				var regEmail = /^([\w\.-]+)@([a-z\d\.-]+)\.([a-z\.]{2,6})$/;
+				$("#agrtYn").val("N");
+				if(!regEmail.test($("#cnclMail").val())){
+					alert("구독신청 이메일이 형식에 맞지 않습니다.");
+					$("#cnclMail").focus();
+					return;
+				}
+				$("#rcptnEml").val($("#cnclMail").val());
+				insertNttrCsnt();
+			};
+			
+			var insertNttrCsnt = function(){
+				var formData = $("#nttrCsntForm1").serialize();
+				$.ajax({
+					type : "GET",
+					url : "/_mngr_/module/newsletter/{menuCode}_insertNttrCsnt.ajax",
+					cache : false,
+					data : formData,
+					success : function(data){
+						if(""==data){
+							var str = "Y"==$("#agrtYn").val()?"구독":"구독해지";
+							alert(str+" 신청이 정상적으로 처리되었습니다.");
+						}else{
+							alert(data);	
+						}
+						$("#agrtYn").val("");
+					},
+					error : function(data){
+						alert("error가 발생하였습니다. 관리자에게 문의하세요.");
+					}
+				});
+			};
+		</script></div>
+	
+	 <div class="layerPopup onLineAccPopup" style="display:none;" id="onLineAcc"></div>
+
+	<!--//wrap-->
+	<div class="layerPopup compInfoPopup" style="display: none;">
+		<div class="deemed"></div>
+		<div class="layerWrap type02">
+			<div class="pop_wrap">
+				<div class="comp_info-pop">
+					<div class="tit_wrap">
+						<p class="tit">기업(기관)정보</p>
+						<button type="button" class="btn_pop-close">
+							<span class="blind">창닫기</span>
+						</button>
+					</div>
+					<div class="con_wrap">
+						<div class="info_list-wrap">
+							<ul>
+								<li>
+									<span class="info_tit">기관명</span>
+									<div class="info_txt">
+										울산창조경제혁신센터 <a href="https://www.k-startup.go.kr" class="btn btn_by-bl">홈페이지 바로가기</a>
+									</div>
+								</li>
+								<li>
+									<span class="info_tit">주소</span>
+									<div class="info_txt">울산 남구 대학로93 5호관 2층(무거동, 울산대학교)</div>
+								</li>
+								<li>
+									<span class="info_tit">전화번호</span>
+									<div class="info_txt">052-222-9120</div>
+								</li>
+								<li>
+									<span class="info_tit">팩스번호</span>
+									<div class="info_txt">052-700-7134</div>
+								</li>
+								<li>
+									<span class="info_tit w100">교통정보</span>
+									<div class="info_box">
+										<div class="item item01">
+											<span class="list_tit orange">버스</span>
+											<div class="list_wrap">
+												<ul>
+													<li>호서전문학교 / 등촌주공3단지 아파트 (정거장)</li>
+													<li>마을버스 강서 06, 경기버스 1002, 간선(파란) 65</li>
+												</ul>
+											</div>
+										</div>
+										<div class="item item02">
+											<span class="list_tit orange">지하철</span>
+											<div class="list_wrap">
+												<ul>
+													<li>5호선 발산역 3번출구 호서전문학교 방면 400m 영광빌딩(1층 포트자동차매장) 2~3호,</li>
+													<li>9호선 양천향교역 6번출구 650m 영관빌딩 2~3층</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</li>
+								<li>
+									<span class="info_tit w100">지도</span>
+									<div class="info_box">
+										<!-- <iframe
+	                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1623.199739006156!2d129.25405969825707!3d35.54383506967351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35662dedbfa3baf3%3A0xf0f273c73fc5f31f!2z7Jq47IKw7LC97KGw6rK97KCc7ZiB7Iug7IS87YSw!5e0!3m2!1sko!2skr!4v1637543341750!5m2!1sko!2skr"
+	                      width="100%" height="500px" style="border:0;" allowfullscreen="" loading="lazy"></iframe> -->
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="btn_wrap">
+							<button type="button" class=" btn btn_bn-bl type02">상세지도보기</button>
+							<button type="button" class="btn btn_by-bk">닫기</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--url복사팝업-->
+	<div class="layerPopup copyUrlPopup" style="display: none;" id="copyUrlPopup">
+		<div class="deemed"></div>
+		<div class="layerWrap">
+			<div class="pop_wrap">
+				<div class="add_copy-pop">
+					<div class="tit_wrap">
+						<p class="tit">
+							<img src="/cubersc/templete/kstartup1/img/logo.png" alt="K-STARTUP">주소복사
+						</p>
+					</div>
+					<div class="con_wrap">
+						<p class="txt">
+							아래의 URL 주소를 <span class="org">Ctrl + C</span> 를 눌러 복사한 후 원하는 곳에 <span class="org">Ctrl + V</span>를 눌러 붙여넣기 하세요.
+						</p>
+						<div class="input_box">
+							<label for="copytarget"><span class="blind">주소</span></label>
+							<input type="text" id="copytarget" title="주소">
+						</div>
+						<div class="btn_wrap">
+							<button class="btn_bn-bl" onclick="ItgJs.copyClipboard('copytarget');return false;">복사</button>
+						</div>
+					</div>
+					<button type="button" class="btn_pop-close" id="copyClipboardCloseButton">
+						<span class="blind">창닫기</span>
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div id="scTop">
+		<div class="top_btn_chatbot" id="btnChatbot"><a href="javascript:void(0);" title="새창 열림" id="a_btnChatbot" onclick="javascript:openChatbot();"><span class="top_tit">챗봇</span></a></div>
+		<div class="top_btn menual" id="btnHelp" style="display:none;"><a href="javascript:void(0);" title="새창 열림" id="a_btnHelp"><span class="top_tit">매뉴얼</span></a></div>
+		<div class="top_btn"><span class="hidden">위로가기</span><a href="javascript:window.scrollTo(0,0);" id="a_btnTop"><span class="top_tit">TOP</span></a></div>
+	</div>
+	
+	<script type="text/javascript" src="/cubersc/templete/kstartup1/js/boardScrap.js"></script>
+	<script>
+	/* 카카오톡 공유하기 */
+
+	
+    var prevOpenCopyUrlPopupFocusElement;
+    
+	/******************************************
+	 * Function 명 : popOnline
+	 * Function 기능명 : 화면 프린트
+	 * Return : 
+	 * 작성자 : (주)아이티굿 개발팀 정성탁
+	 * 작성일 : 2022-04-01
+	 * 변경로그 : 22022-04-01
+	 ******************************************/
+    function popOnline(){
+    	console.log("trestest");
+    	 $.ajax({
+		      type:'post'
+		    , url: "/web/comm/onlineAccFrm.do"
+		  //, data:""
+			, dataType: "html"
+			, cache:false
+			, async:false
+		    , contentType: "text/plain; charset=utf-8"
+			, success: function(data) {
+				let onLineAccPopup = document.querySelector(".onLineAccPopup");
+		    	onLineAccPopup.style.display = "block";
+                $('#onLineAcc').html(data);
+                setTabInnerLayerPopup("onLineAcc");
+			}
+	  });
+    	//$('#popOnLineAcc').show();
+    	//var onLineAccPopup = document.querySelector(".onLineAccPopup");
+    	//onLineAccPopup.style.display = "block";
+    }
+	
+	
+    /******************************************
+	 * Function 명 : fn_FileHwpDw
+	 * Function 기능명 : a링크 파일 다운로드
+	 * Return : 
+	 * 작성자 : (주)아이티굿 개발팀 정성탁
+	 * 작성일 : 2022-01-25
+	 * 변경로그 : 2022-01-25
+	 ******************************************/
+	function fn_FileHwpDw(fm){
+		location.href= "/web/comm/fileDownHwp.do?orgFileNm="+encodeURIComponent(encodeURIComponent(fm));
+	}
+	
+	
+	/******************************************
+	 * Function 명 : btnPrint
+	 * Function 기능명 : 화면 프린트
+	 * Return : 
+	 * 작성자 : (주)아이티굿 개발팀 정성탁
+	 * 작성일 : 2022-01-25
+	 * 변경로그 : 2022-01-25
+	 ******************************************/
+	function btnPrint(){
+	/*
+		var css = '@page{size:landscape;}',
+		head = document.head || document.getElementsByTagName('head')[0],
+		style = document.createElement('style');
+		style.type ='text/css';
+		style.media = 'print';
+		if(style.styleSheet){
+			style.styleSheet.cssText = css;
+		}else{
+			style.appendChild(document.createTextNode(css));
+		}
+		
+		head.appendChild(style);
+       window.print();
+   */
+   
+   let divToPrint = $('#contentViewHtml').html();
+   document.body.innerHTML = divToPrint;
+   window.print();
+   location.reload();
+   
+   }
+	
+	function fnManualView(nv){
+    	let tmpUrl = "/web/cskin/jobJson.do?reqFileSqno="+nv;
+    	window.open(tmpUrl,'_blank');
+    }
+	
+	function checkManual(gbn) {
+		var href = location.href;
+		var pos = href.indexOf(".do");
+		var str = href.substring(0, pos);
+		
+		pos = str.lastIndexOf("/");
+		var menu_code = str.substring(pos + 1, str.length + 1);
+		
+		$.ajax({
+		     type:'post'
+		    , url: "/web/common/checkManual.ajax"
+		    , data:{
+		    	menuCode : menu_code
+		    	, userMngrClssCd : "UMC010"
+		    }
+			, dataType: "json"
+		    , contentType: "application/x-www-form-urlencoded; charset=UTF-8"
+			, success: function(data) {
+				if(data != null && data.result != null && data.result.atchFileIdEnc != null) {
+					$("#btnHelp").show();
+					$("#btnHelp").attr("onclick", "fnManualView('" + data.result.atchFileIdEnc + "');");
+				}
+			}
+		    , error: function(a, b, c) {
+		    	console.log(a + "/" + b + "/" + c);
+		    }
+	  	});
+	}
+	
+	
+		$(document).ready(function() {
+			checkManual("user");
+			
+			 
+			var menuUrl = "list_fnd_guide";
+			$("#container").removeClass();
+			if (menuUrl) {
+				$("." + menuUrl).addClass("on");
+				if (menuUrl == "memberRegist") {
+					$("#container").addClass("logInWrap");
+					$("#container").addClass("join");
+				} else if (menuUrl == "findId") {
+					$("#container").addClass("logInWrap");
+					$("#container").addClass("search-id");
+				} else if (menuUrl == "findPwd") {
+					$("#container").addClass("logInWrap");
+					$("#container").addClass("search-pwd");
+				} else if (menuUrl == "userlogin") {
+					$("#container").addClass("logInWrap");
+				}  else if (menuUrl == "pmsBizUnvsRedirect") {
+					$("#container").addClass("logInWrap");
+				} else if (menuUrl == "userCert") {
+					$("#container").addClass("logInWrap");
+				} else if (menuUrl == "userLoginAndCertAuth") {
+					$("#container").addClass("logInWrap");
+				}
+			}
+			
+			var shareURL = location.href;
+			/* var arr = shareURL.split('/');
+			var domainURL = arr[0] + "//" + arr[2]
+
+			 
+			//Kakao.init('76e802bf0d97154ded9cbff44ef496e2')
+			Kakao.init('4cd5bb57b6309321f613f7eb1424d1be')
+			Kakao.Link.createDefaultButton({
+			      container: '#kakaoId',
+			      objectType: 'feed',
+			      content: {
+			        title: "",
+			        description: '',
+			        imageUrl: domainURL + '/cubersc/common/img/defalut_kakao.jpg',
+			        link: {
+			          mobileWebUrl: shareURL,
+			          webUrl: shareURL
+			        }
+			      }
+			});
+			 */
+
+			$("#facebookId").click(function() {
+				ItgJs.sendSns('facebook', shareURL, '')
+			})
+
+			$("#twitterId").click(function() {
+				ItgJs.sendSns('twitter', shareURL, '')
+			})
+
+/* 			$("#kakaoId").click(function() {
+				ItgJs.sendSns('kakaotalk', shareURL, '')
+			}) */
+			
+			var schM = "";
+			var menuCode = "webFND_GUIDE";
+			
+			if(schM == "view" || menuCode == "bizpbanc-deadline") {
+				$("#id_rss").hide();
+			}
+			
+			$(".upperButton").each(function(i, v) {
+				if($(this).hasClass("on")) {
+					$(this).append("<span class=\"hidden\">선택됨</span>");
+				}
+			});
+		});
+
+		
+		/******************************************
+		 * Function 명 : copyURL
+		 * Function 기능명 : 주소복사
+		 * Return : 
+		 * 작성자 : (주)아이티굿 개발팀 정성탁
+		 * 작성일 : 2022-03-02
+		 * 변경로그 : 2022-03-02
+		 ******************************************/
+		function copyURL() {
+			prevOpenCopyUrlPopupFocusElement = document.activeElement;
+			let nowUrl = document.location.href;
+			
+			$.ajax({
+			     type:'post'
+			    , url: "/web/comm/shortenUrlKst.do"
+			    , data:{longUrl:nowUrl}
+				, dataType: "json"
+			    , contentType: "application/x-www-form-urlencoded; charset=UTF-8"
+				, success: function(data) {
+					var result = data.result;
+					result = result.replaceAll("http://", "https://");
+					$('#copytarget').val(result);
+				}
+		  	});
+
+			//$('#copytarget').val(nowUrl);
+		    
+			var copyUrlPopup = document.querySelector(".copyUrlPopup");
+			copyUrlPopup.style.display = "block";
+			setTabInnerLayerPopup("copyUrlPopup");
+		}
+		
+		var focusedElementBeforeLayerPop;
+
+		function openNews_letter() {
+			prevOpenCopyUrlPopupFocusElement = document.activeElement;
+			var newsLetterPopup = document.querySelector(".newsLetterPopup");
+			focusedElementBeforeLayerPop = document.activeElement;
+			newsLetterPopup.style.display = "block";
+			setTabInnerLayerPopup("newsLetterPopup");
+			$(".news_letter-pop .btn_pop-close").focus();
+		}
+
+		function openComp_info() {
+			var compInfoPopup = document.querySelector(".compInfoPopup");
+			compInfoPopup.style.display = "block";
+		}
+
+		/******************************************
+         * Function 명 : getTabMenu(id, name, depth)
+         * Function 기능명 : 
+         * Parameters : id = 메뉴코드, name = 메뉴명, depth = depth1, depth2
+         * Return : void
+         * 작성자 : (주)아이티굿 개발팀 강종찬
+         * 작성일 : 2022-03-02
+         * 변경로그 : 2022-04-11
+         * 변경점 : 1뎁스 클릭시에는 3뎁스 display none 처리
+         ******************************************/
+		function getTabMenu(id, name, depth) {
+			if(depth == 'depth1'){
+                jQuery('.path_item.n3').css("display", "none");
+            } else if (depth == 'depth2'){
+				jQuery('.path_item.n3').css("display", "");
+			}
+			// 메뉴 가져오기 ajax
+            $
+                    .ajax({
+                        url : "/web/tabMenuList.ajax",
+                        data : {
+                            id : id
+                        },
+                        dataType : "json",
+                        async : false,
+                        success : function(data) {
+                            if (data) {
+                                var tab = ""
+                                var target = depth[depth.length - 1];
+                                target++;
+                                for (var i = 0; i < data.length; i++) {
+                                    if(data[i].subtree == '0') {
+                                        tab += "<li class=\"basic_item\"><a class=\"basic_anchor\" href=\"/web/contents/"+data[i].menuCode+".do\" title=\"" + data[i].menuName + "\">"
+                                        + data[i].menuName + "</a></li>";
+                                    } else {
+                                        tab += "<li class=\"basic_item\"><a class=\"basic_anchor\" href=\"javascript:void(0)\" "; 
+                                        tab += "onclick=\"getTabMenu('" + data[i].menuCode +  "','" + data[i].menuName + "','" + "depth" + (target) + "');\" title=\"" + data[i].menuName + "\">";
+                                        tab += data[i].menuName + "</a></li>";
+                                    }
+                                    
+                                }
+                                target --;
+                                $("#tabMenuBtn" + (target)).text(name);
+                                $("#tabMenuBtn" + (++target)).text(data[0].menuName);
+                                $("#tabMenuUl" + (target)).html(tab);
+                                /* $(".path_item.n2 .path_panel").slideDown();
+                                $(".path_item.n1 .path_panel").slideUp();
+                                $(".path_item.n1").removeClass("active");
+                                $(".path_item.n2").addClass("active"); */
+                            }
+                            else{
+                                location.href="/web/contents/"+id+".do";
+                            }
+                        },
+                        error : function(request, status, error) {
+                            alert("code:" + request.status + "\n" + "message:"
+                                    + request.responseText + "\n" + "error:"
+                                    + error);
+                        }
+                    });
+        }
+
+		/* function getTabMenu2(id){
+			$.ajax({
+				url:"/web/tabMenuList.ajax",
+				data : {
+					id : id
+				},
+				dataType : "json",
+				async : false,
+				success : function(data){
+					if(data.length != 0){
+						var tab = ""
+						for(var i=0; i<data.length; i++){
+							tab += "<li class=\"basic_item\"><a class\"basic_anchor\" href=\"/web/contents/"+data[i].menuCode+".do\">"+data[i].menuName+"</a></li>";
+						}
+						$("#tabMenuUl2").html(tab);
+						$("#tabMenuBtn2").text("사업 소식");
+					}
+				},
+				error:function(request,status,error){
+					alert("code:"+request.status+"\n"+"message:"+request.responseText+"\n"+"error:"+error);
+				}
+			});
+		} */
+		
+		var beforeTrapTabKeyElement = null;
+		var beforeTrapTabKeyFunction = null;
+		var beforeOpenPopupFocusElement = null;
+		function setTabInnerLayerPopup(layerPopupDivId) {	
+			beforeOpenPopupFocusElement = document.activeElement;
+			var subFocusableElementsString = 'a[href], area[href], input:not([disable]), select:not([disable]), textarea:not([disable]), button:not([disable]), iframe, object, embed, [tabindex="0"], [contenteditable]';
+			var subFocusableElements = document.querySelector('#' + layerPopupDivId).querySelectorAll(subFocusableElementsString);
+			subFocusableElements = Array.prototype.slice.call(subFocusableElements);
+
+			var newSubFocusableElements = new Array();
+			
+			for (var i=0; i<subFocusableElements.length; i++) {
+				if (subFocusableElements[i] != null && $(subFocusableElements[i]).is(":visible") == true) {
+					newSubFocusableElements.push(subFocusableElements[i]);
+				}
+			}
+			
+			var subFirstTabStop = newSubFocusableElements[0];
+			var subLastTabStop = newSubFocusableElements[newSubFocusableElements.length - 1];
+
+			if (subFirstTabStop == null || subFirstTabStop == "" || $(subFirstTabStop).length < 1) {
+				subFirstTabStop = subFocusableElements[0];
+			}
+			
+			if (subLastTabStop == null || subLastTabStop == "" || $(subLastTabStop).length < 1) {
+				subLastTabStop = subFocusableElements[subFocusableElements.length - 1];
+			}
+			
+			// 해당 팝업이 닫혀있다면 오픈
+			if ($("#" + layerPopupDivId).is(":visible") == false) {
+				$("#" + layerPopupDivId).show();
+			}
+			
+			subFirstTabStop.focus();
+			
+			function trapTabKey(e) {
+				if(e.keyCode === 9) {
+					if(e.shiftKey) {
+						if(document.activeElement === subFirstTabStop) {
+							e.preventDefault();
+							subLastTabStop.focus();
+						}
+					} else {
+						if(document.activeElement === subLastTabStop) {
+							e.preventDefault();
+							subFirstTabStop.focus();
+						}
+					}
+				} 
+				if(e.keyCode === 27) {
+					$("#" + layerPopupDivId).find(".btn_pop-close").click();
+				}
+			}
+
+			if (beforeTrapTabKeyElement != null && beforeTrapTabKeyFunction != null) {
+				beforeTrapTabKeyElement.removeEventListener('keydown', beforeTrapTabKeyFunction);
+			}
+			
+			beforeTrapTabKeyElement = document.querySelector('#' + layerPopupDivId);
+			beforeTrapTabKeyFunction = trapTabKey;
+			beforeTrapTabKeyElement.addEventListener('keydown', beforeTrapTabKeyFunction);
+		}
+		
+		/* function setTabInnerLayerPopup(layerPopupDivId) {
+			var subFocusableElementsString = 'a[href], area[href], input:not([disable]), select:not([disable]), textarea:not([disable]), button:not([disable]), iframe, object, embed, [tabindex="0"], [contenteditable]';
+			var subFocusableElements = document.querySelector('#' + layerPopupDivId).querySelectorAll(subFocusableElementsString);
+			subFocusableElements = Array.prototype.slice.call(subFocusableElements);
+
+			var subFirstTabStop = subFocusableElements[0];
+			var subLastTabStop = subFocusableElements[subFocusableElements.length - 1];
+
+			subFirstTabStop.focus();
+
+			function trapTabKey(e) {
+				console.log(e.keyCode);
+				if(e.keyCode === 9) {
+					if(e.shiftKey) {
+						if(document.activeElement === subFirstTabStop) {
+							e.preventDefault();
+							subLastTabStop.focus();
+						}
+					} else {
+						if(document.activeElement === subLastTabStop) {
+							e.preventDefault();
+							subFirstTabStop.focus();
+						}
+					}
+				} 
+				if(e.keyCode === 27) {
+					$("#" + layerPopupDivId).find(".btn_pop-close").click();
+				}
+			}
+
+
+			document.querySelector('#' + layerPopupDivId).addEventListener('keydown', trapTabKey);
+		} */
+	</script>
+
+	
+<!-- <script src="https://developers.kakao.com/sdk/js/kakao.min.js" type="text/javascript"></script> -->
+<script src="/cubersc/templete/kstartup1/js/kakao.min.js" type="text/javascript"></script>
+<script type="text/javaScript"> 
+/*<![CDATA[ */
+	Kakao.init("4cd5bb57b6309321f613f7eb1424d1be");
+
+	var pgeTitle = "&gt;K-Startup 창업지원포털&gt;알림마당&gt;창업정보&gt;사업 소식";
+	if (pgeTitle =='undefined' || pgeTitle == null || pgeTitle == '' ) {
+		if(document.title != "") {
+			pgeTitle  = document.title.split('>')[0];
+		} else {
+			pgeTitle = "K-Startup";
+		}
+	}
+	
+	Kakao.Link.createDefaultButton({
+	   	container: '#kakaoId',
+     	objectType: 'feed',
+     	content: {
+	      	title: pgeTitle,
+	      	imageUrl: 'https://www.k-startup.go.kr/images/main_kstartup.jpg', 
+				imageWidth: 300,
+					imageHeight:200,
+	      	link: {
+	        	mobileWebUrl: location.href,
+	          	webUrl: location.href
+	       	}
+    	},
+    	buttons: [{
+			title: "K-Startup 창업지원포털",
+			link: {
+				mobileWebUrl: location.href,
+				webUrl: location.href
+			}
+		}]
+	});
+/* ]]> */
+</script>
+
+	<!-- 본문 영역 -->
+
+	<!--footer-->
+	
+
+
+	<div id="loadingLayer" style="position: fixed; display: block; width: 100%; background-color: rgba(0,0,0,0.6); z-index: 9999; top: 0; left: 0;"></div>
+	<!--//footer-->
+
+</body>
+</html>
